@@ -1,0 +1,442 @@
+{
+  "config_path": "biology_expert.yml",
+  "timestamp": "2025-11-09T09:37:53.865357",
+  "object_ids": [
+    "6796cf473eff0c142a8b40b8",
+    "67952b1fa1a09a48feac37ac",
+    "679747f9f9f986ea7fcaa78e",
+    "6795e2f373bf14921fb311f1",
+    "6795134b52a365d1167cc22d",
+    "6796d0da0db3e7925685b212",
+    "6795c420a1a09a48feb1f50d",
+    "6796457f0db3e79256806d2b",
+    "6794f8953e76d5b587243ca7",
+    "6796d3b78d90554e60782714"
+  ],
+  "evaluation_result": {
+    "config_name": "biology_expert",
+    "num_candidates": 10,
+    "average_final_score": 36.66666666666667,
+    "average_soft_scores": [
+      {
+        "criteria_name": "molecular_biology_research",
+        "reasoning": null,
+        "average_score": 8.1
+      },
+      {
+        "criteria_name": "experimental_design_skills",
+        "reasoning": null,
+        "average_score": 7.5
+      },
+      {
+        "criteria_name": "teaching_mentoring_experience",
+        "reasoning": null,
+        "average_score": 6.5
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "phd_from_top_us_university",
+        "reasoning": null,
+        "pass_rate": 0.5
+      },
+      {
+        "criteria_name": "undergraduate_location",
+        "reasoning": null,
+        "pass_rate": 0.5
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Warlen Pereira Piedade",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/warlen-pereira-piedade-827a7537",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Candidate holds a Ph.D. in Cellular, Molecular and Developmental Biology from University of Kentucky and has postdoctoral research experience at Harvard Medical School and Boston Children's Hospital, indicating strong research background likely including peer-reviewed publications.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Candidate's Ph.D. and postdoctoral work in molecular biology and cardiology research imply substantial experience with experimental design and relevant lab techniques, though specific mention of CRISPR, PCR, or sequencing is not provided.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "Candidate has experience teaching biology at University of Kentucky, high school, and other institutions, demonstrating solid teaching and mentoring experience.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "Undergraduate studies were completed at Universidade Estadual Paulista (UNESP) in Brazil, not in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "Ph.D. was obtained from University of Kentucky, which is a reputable U.S. university, but not generally ranked as a top-tier (Ivy League or equivalent) institution for biology.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796cf473eff0c142a8b40b8",
+          "name": "Warlen Pereira Piedade",
+          "linkedinId": "warlen-pereira-piedade-827a7537"
+        }
+      },
+      {
+        "candidate_name": "Mahsa Taherzadeh",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/mahsa-taherzadeh-81659a137",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Extensive experience in molecular biology, genetics, and related fields with over fifteen years of bench work. Includes work on DNA/RNA sequencing and molecular techniques indicative of strong research background.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Experienced with multiple lab techniques including DNA/RNA sequencing, Q-PCR, enzyme assays, western blotting, and recombinant protein purification, suggesting strong experimental skills and familiarity with relevant molecular biology methods.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "No explicit mention of teaching or mentoring undergraduates or involvement in collaborative interdisciplinary research in the provided data; focus is primarily on research roles.",
+            "score": 3.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "Candidate's undergraduate location is not specified, so cannot confirm completion in U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "PhD obtained from McGill University in Canada, which is a top Canadian university, but not a U.S. university; thus does not meet the requirement for a PhD from a top U.S. university.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67952b1fa1a09a48feac37ac",
+          "name": "Mahsa Taherzadeh",
+          "linkedinId": "mahsa-taherzadeh-81659a137"
+        }
+      },
+      {
+        "candidate_name": "Siqi Zhao",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/siqi-zhao-206077135",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Candidate's experience is primarily in computational biology and AI/ML applied to biology, with no explicit mention of molecular biology, genetics, cell biology, or publications specifically in these areas.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Candidate has experience with experimental design and research, but no explicit mention of hands-on lab techniques such as CRISPR, PCR, or sequencing.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "No information provided about teaching or mentoring experience or interdisciplinary collaboration.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "Undergraduate degree completed at St. John's College, which is located in the United States.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "PhD obtained from Washington University School of Medicine in St. Louis, which is considered a top U.S. university in biomedical fields.",
+            "passes": true
+          }
+        ],
+        "final_score": 36.66666666666667,
+        "raw_data": {
+          "_id": "679747f9f9f986ea7fcaa78e",
+          "name": "Siqi Zhao",
+          "linkedinId": "siqi-zhao-206077135"
+        }
+      },
+      {
+        "candidate_name": "Jonghyeon Shin",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jonghyeon-shin-a143958b",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Candidate has extensive experience in synthetic biology, genetic circuit design, genetic engineering, and metabolic engineering, which are closely related to molecular biology and gene expression. However, no explicit mention of publications in peer-reviewed journals was given in the data.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Candidate explicitly states proficiency in experimental design and data analysis independently. Skills include genetic engineering, flow cytometry, microfluidics, and fluorescence microscopy which are advanced lab techniques relevant to molecular biology.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "No information provided on mentoring students, teaching undergraduate courses, or interdisciplinary research collaborations.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "The candidate's undergraduate location is not specified. Therefore, it is unclear if undergraduate studies were completed in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "Candidate holds a Doctorate from University of Minnesota in Physics. While University of Minnesota is a reputable institution, the degree is in Physics, not Biology. Therefore, candidate does not meet PhD in Biology requirement from a top US university.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795e2f373bf14921fb311f1",
+          "name": "Jonghyeon Shin",
+          "linkedinId": "jonghyeon-shin-a143958b"
+        }
+      },
+      {
+        "candidate_name": "Steven Singer",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/steven-singer-6587a19",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Extensive research experience in molecular biology and related fields as demonstrated by positions at Harvard Medical School, NIH, and Georgetown University, including a doctoral degree in Microbiology and Immunology. Likely has publications given research fellow positions and professor roles.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Experience in advanced research environments such as NIH and Harvard Medical School suggests familiarity with experimental design and lab techniques common in molecular biology. Specific techniques (e.g., CRISPR, PCR) are not explicitly mentioned but implied by research level.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "Held multiple academic positions at Georgetown University culminating in Chair of Biology, indicating significant teaching and mentoring experience including likely undergraduate courses and student supervision.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "Completed AB degree at Princeton University, which is a U.S. institution.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "Earned doctoral degree from Stanford University School of Medicine, which is considered a top U.S. university.",
+            "passes": true
+          }
+        ],
+        "final_score": 86.66666666666667,
+        "raw_data": {
+          "_id": "6795134b52a365d1167cc22d",
+          "name": "Steven Singer",
+          "linkedinId": "steven-singer-6587a19"
+        }
+      },
+      {
+        "candidate_name": "Naiomi Hunter",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/naiomi-hunter-2aa1a6168",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Candidate has research experience in genetics and gene expression, including work on CRISPR/Cas9 gene editing and genetic engineering of opsin genes, indicating strong molecular biology research background.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Experience with CRISPR/Cas9 gene editing, transcriptome assembly, and novel genomic data analysis pipelines shows strong experimental design and lab technique skills.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "Has mentoring experience at the American Museum of Natural History leading a python coding project for interns, demonstrating teaching and mentoring skills.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "Completed undergraduate degree at University of New Hampshire, located in the U.S.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "PhD candidate at Stanford University, a top U.S. university, in genetics.",
+            "passes": true
+          }
+        ],
+        "final_score": 76.66666666666666,
+        "raw_data": {
+          "_id": "6796d0da0db3e7925685b212",
+          "name": "Naiomi Hunter",
+          "linkedinId": "naiomi-hunter-2aa1a6168"
+        }
+      },
+      {
+        "candidate_name": "Ann Corsi",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/ann-corsi-ph-d-a04a9012b",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "The candidate has a PhD in Molecular and Cell Biology from UC Berkeley and experience as a postdoctoral research fellow and professor with demonstrated research expertise, indicating strong research background in molecular biology and genetics.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "The summary does not specify familiarity with specific lab techniques like CRISPR or PCR but involvement in molecular and cell biology research implies competence in experimental design and standard molecular biology lab techniques.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "The candidate is a Professor of Biology and Associate Dean of Graduate Programs and Research, showing significant teaching and mentoring experience in higher education.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "The candidate completed their undergraduate degree at Cornell University, located in the U.S.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "The candidate holds a PhD from University of California, Berkeley, which is recognized as a top U.S. university.",
+            "passes": true
+          }
+        ],
+        "final_score": 83.33333333333334,
+        "raw_data": {
+          "_id": "6795c420a1a09a48feb1f50d",
+          "name": "Ann Corsi",
+          "linkedinId": "ann-corsi-ph-d-a04a9012b"
+        }
+      },
+      {
+        "candidate_name": "Kevin Jin",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/kevin-jin-7a879ab1",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "The candidate has over 20 years of experience in genomics and cell biology, has worked at prestigious institutions such as Harvard, MIT, Novartis, and the Allen Institute, and has co-authored several peer-reviewed publications.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "The candidate has led research teams involving genomic analyses and has collaborated on development of software tools for large-scale genomic analyses, indicating strong skills in experimental design and data analysis, though specific lab techniques like CRISPR or PCR are not directly mentioned.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "The candidate has served as an Assistant Professor teaching undergraduate and graduate courses and has mentored over 25 graduate students and postdocs, demonstrating significant teaching and mentoring experience.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "The candidate completed their undergraduate degree at the University of California, Berkeley, which is in the U.S.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "The candidate earned a PhD from Stanford University, which is consistently ranked as a top U.S. university.",
+            "passes": true
+          }
+        ],
+        "final_score": 83.33333333333334,
+        "raw_data": {
+          "_id": "6796457f0db3e79256806d2b",
+          "name": "Kevin Jin",
+          "linkedinId": "kevin-jin-7a879ab1"
+        }
+      },
+      {
+        "candidate_name": "Simon Coppard",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/simon-coppard-2384901b",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "Candidate has strong experience in molecular biology, gene expression and regulation, and transcriptomics, which are relevant to molecular biology research. Has a demonstrated history in the higher education industry which likely includes peer-reviewed research.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "Candidate is skilled in molecular phylogenetics, gene expression and regulation, transcriptomics, and scientific writing, suggesting familiarity with experimental design and data analysis. However, no explicit mention of specific lab techniques like CRISPR, PCR, or sequencing.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "Has extensive teaching experience as a Senior Lecturer and coordinator roles, mentoring students and teaching biology courses is explicitly stated.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "No explicit information on undergraduate location is provided, so this cannot be confirmed.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "PhD was completed at the University of London, which is a UK university, not a top US university. Therefore, does not meet this criteria.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794f8953e76d5b587243ca7",
+          "name": "Simon Coppard",
+          "linkedinId": "simon-coppard-2384901b"
+        }
+      },
+      {
+        "candidate_name": "Stephanie Ramadan",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/stephanieramadanphd",
+        "soft_scores": [
+          {
+            "criteria_name": "molecular_biology_research",
+            "reasoning": "The candidate has extensive postdoctoral experience in molecular biology, genetics, cancer biology, and developmental biology. She has led research projects involving protein-protein interactions and genomic methods, demonstrating strong research expertise in molecular biology and related fields.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "experimental_design_skills",
+            "reasoning": "The candidate has designed and executed challenging research questions, created novel screening methods using next-generation sequencing, and developed functional assays for cell-cycle proteins. This indicates strong familiarity with experimental design, data analysis, and advanced lab techniques.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "teaching_mentoring_experience",
+            "reasoning": "The candidate is an Assistant Professor with experience in inclusive teaching methodologies and has shown strong commitment to mentoring and advising students, fostering student success and promoting diversity.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location",
+            "reasoning": "The candidate's undergraduate location is not specified in the profile.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_from_top_us_university",
+            "reasoning": "The candidate holds a PhD from the University of Delaware, which is not generally classified as a top-tier US university for biology compared to institutions like Harvard, MIT, Stanford, Berkeley, etc.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796d3b78d90554e60782714",
+          "name": "Stephanie Ramadan",
+          "linkedinId": "stephanieramadanphd"
+        }
+      }
+    ]
+  }
+}

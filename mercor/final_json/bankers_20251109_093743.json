@@ -1,0 +1,442 @@
+{
+  "config_path": "bankers.yml",
+  "timestamp": "2025-11-09T09:37:43.625588",
+  "object_ids": [
+    "679571fa8d90554e606b3f67",
+    "6796c1418a14699f16121dc1",
+    "67963e177e0084c5fa7c7796",
+    "6796854b7e0084c5fa7f1d9b",
+    "6796959552a365d1168aefb3",
+    "6796d70cf9f986ea7fc6de6b",
+    "6796c87d8d90554e6077b766",
+    "679603bf0db3e792567dfdcb",
+    "6796f0d173bf14921fbcbd1e",
+    "67953f4ef9f986ea7fb85992"
+  ],
+  "evaluation_result": {
+    "config_name": "bankers",
+    "num_candidates": 10,
+    "average_final_score": 16.333333333333336,
+    "average_soft_scores": [
+      {
+        "criteria_name": "healthcare_ma_transactions",
+        "reasoning": null,
+        "average_score": 2.5
+      },
+      {
+        "criteria_name": "healthcare_investment_banking_experience",
+        "reasoning": null,
+        "average_score": 2.7
+      },
+      {
+        "criteria_name": "healthcare_metrics_knowledge",
+        "reasoning": null,
+        "average_score": 1.3
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "mba_us_university",
+        "reasoning": null,
+        "pass_rate": 0.8
+      },
+      {
+        "criteria_name": "two_plus_years_banking",
+        "reasoning": null,
+        "pass_rate": 1.0
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "David D.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/david-descoteaux",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "The candidate's profile focuses on technology, media, communications, and industrials sectors with no specific mention of healthcare industry experience, biotech, pharma services, or provider networks.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "There is no explicit indication that the candidate has led or contributed to healthcare M&A, recapitalizations, or growth equity investments. Transaction experience appears broad but not healthcare-specific.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "The candidate’s summary and experience do not reference healthcare-specific metrics or regulatory frameworks like payer-provider integration or RCM optimization.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "The candidate holds an MBA with Honors from the University of Chicago Booth School of Business, which is a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "The candidate has over 25 years of investment banking experience in various senior roles.",
+            "passes": true
+          }
+        ],
+        "final_score": 16.666666666666664,
+        "raw_data": {
+          "_id": "679571fa8d90554e606b3f67",
+          "name": "David D.",
+          "linkedinId": "david-descoteaux"
+        }
+      },
+      {
+        "candidate_name": "Harsha P.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/harshapakhal",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "Candidate has significant investment banking experience but focused on Global Industrials; no specific mention of healthcare sector experience in investment banking or private equity roles.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "No explicit evidence of leading or contributing to healthcare M&A or related transactions; background is primarily in industrial sectors with corporate development and product management roles without healthcare focus.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "Candidate's expertise is broadly in corporate finance and product management with no direct reference to healthcare-specific metrics or regulatory frameworks.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "Candidate holds an MBA from The University of Chicago Booth School of Business, a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "Candidate has over 10 years of experience including investment banking roles at Morgan Stanley as Vice President and Associate, clearly more than 2 years.",
+            "passes": true
+          }
+        ],
+        "final_score": 20.000000000000004,
+        "raw_data": {
+          "_id": "6796c1418a14699f16121dc1",
+          "name": "Harsha P.",
+          "linkedinId": "harshapakhal"
+        }
+      },
+      {
+        "candidate_name": "Karen Croyle",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/karen-croyle",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "Candidate has experience advising on healthcare-related M&A transactions during tenure at Livingstone, which included healthcare among other sectors. However, primary investment banking and leadership roles appear focused on other sectors like industrials, chemicals, real estate, and consumer; healthcare specialization is not prominently demonstrated.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "Candidate contributed to healthcare M&A transactions at Livingstone as an associate, successfully advising on 14 transactions across multiple verticals including healthcare. However, no explicit leadership in healthcare transactions or growth equity investments is described, nor a focused healthcare M&A specialization.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "Candidate demonstrates broad M&A and financial analysis expertise but no specific mention of healthcare metrics, regulatory frameworks, or industry-specific value creation strategies like payer-provider integration or revenue cycle management.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "Candidate holds an MBA in Analytic Finance, but the university is not specified. No clear evidence of MBA from a U.S. university is provided.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "Candidate has extensive investment banking experience including senior roles and multiple years at firms like Balmoral Advisors, Livingstone, and Alpha Alternatives, well above two years of experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67963e177e0084c5fa7c7796",
+          "name": "Karen Croyle",
+          "linkedinId": "karen-croyle"
+        }
+      },
+      {
+        "candidate_name": "David D.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/david-d-000195b",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "The candidate has extensive M&A and investment banking experience but primarily in technology, media, communications, and industrial sectors. There is no mention of healthcare-specific experience or sub-verticals such as biotech, pharma services, or provider networks.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "No indication in the summary or experience that the candidate has led or contributed to healthcare M&A, recapitalizations, or growth equity investments.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "No evidence provided of familiarity with healthcare-specific metrics, regulatory frameworks, or value creation strategies related to healthcare.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "Candidate holds an MBA with Honors from the University of Chicago Booth School of Business, a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "Candidate has many years of investment banking experience including roles at UBS, Lazard, Deutsche Bank, and others well beyond two years.",
+            "passes": true
+          }
+        ],
+        "final_score": 16.666666666666664,
+        "raw_data": {
+          "_id": "6796854b7e0084c5fa7f1d9b",
+          "name": "David D.",
+          "linkedinId": "david-d-000195b"
+        }
+      },
+      {
+        "candidate_name": "Marcin (Martin) Wegrzynski",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/mwegrzynski",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "The candidate has extensive experience in corporate finance, M&A, and legal advisory across various industries and geographies, but there is no explicit indication of specialized experience in healthcare investment banking, digital health, or provider networks.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "While the candidate has significant M&A advisory experience and involvement in complex transactions, there is no clear evidence of involvement specifically in healthcare M&A, recapitalizations, or growth equity investments related to healthcare.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "The candidate does not demonstrate familiarity with healthcare-specific metrics, regulatory frameworks, or value creation strategies pertinent to healthcare such as payer-provider integration or revenue cycle management optimization based on the provided information.",
+            "score": 0.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "The candidate holds an MBA from The University of Chicago Booth School of Business, which is a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "The candidate has extensive corporate finance, M&A, and advisory experience over several years, including roles at advisory boutiques and law firms supporting transactions, which collectively exceed two years in relevant roles.",
+            "passes": true
+          }
+        ],
+        "final_score": 13.333333333333334,
+        "raw_data": {
+          "_id": "6796959552a365d1168aefb3",
+          "name": "Marcin (Martin) Wegrzynski",
+          "linkedinId": "mwegrzynski"
+        }
+      },
+      {
+        "candidate_name": "Jim Janesky",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jimjanesky",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "Candidate's experience includes roles in healthcare advisory and consulting (LLH Healthcare Independent Consultant), but primary investment banking experience is in business services and general advisory roles, with no explicit focus on healthcare investment banking or sub-verticals like biotech or provider networks. Overall, limited specialized healthcare investment banking exposure.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "No explicit mention of leading or contributing directly to healthcare M&A or recapitalization transactions. Experience shows advisory and consulting in business services and healthcare consulting, but lacks clear evidence of healthcare-specific M&A transaction involvement.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "Candidate's background does not detail familiarity with healthcare-specific metrics, regulatory frameworks, or value creation strategies such as payer-provider integration or revenue cycle management. Limited indication of deep healthcare sector knowledge beyond consulting work.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "Candidate holds an MBA from University of Houston, which is a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "Candidate has extensive experience in investment banking and corporate advisory roles across several firms, including senior and managing director positions, indicating well over two years' experience in investment banking and corporate finance.",
+            "passes": true
+          }
+        ],
+        "final_score": 23.333333333333332,
+        "raw_data": {
+          "_id": "6796d70cf9f986ea7fc6de6b",
+          "name": "Jim Janesky",
+          "linkedinId": "jimjanesky"
+        }
+      },
+      {
+        "candidate_name": "Anurag Sharma",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/a9urag",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "Candidate's experience is focused on Financial Institutions Group and FinTech sectors, with no mention of healthcare investment banking or related sub-verticals.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "No evidence of leading or contributing to healthcare M&A, recapitalizations, or growth equity investments was found in the candidate's background.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "Candidate demonstrates knowledge in banking and FinTech but does not mention familiarity with healthcare-specific metrics, regulatory frameworks, or value creation strategies.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "Candidate has an MBA from Georgetown University, which is a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "Candidate has over 7 years of investment banking experience with firms like Jefferies, Barclays, and UBS, exceeding the 2+ years requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 10.000000000000002,
+        "raw_data": {
+          "_id": "6796c87d8d90554e6077b766",
+          "name": "Anurag Sharma",
+          "linkedinId": "a9urag"
+        }
+      },
+      {
+        "candidate_name": "Vijay Easwar",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/vijay-easwar",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "The candidate has 18+ years of global experience in investment banking and corporate development across multiple industries such as chemicals, industrials, manufacturing, and services. There is no mention or evidence of specialized experience or focus in healthcare investment banking or healthcare sub-verticals.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "No information about involvement in healthcare M&A, recapitalizations, or growth equity transactions is provided in the candidate's profile. Experience appears concentrated in chemicals, industrial sectors, and general M&A.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "There is no indication of familiarity with healthcare-specific metrics, regulatory frameworks, or healthcare value creation strategies based on the summary and experience provided.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "The candidate holds an MBA from Emory University - Goizueta Business School, which is a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "The candidate has 18+ years of experience in investment banking, corporate finance, M&A, and related advisory roles.",
+            "passes": true
+          }
+        ],
+        "final_score": 10.000000000000002,
+        "raw_data": {
+          "_id": "679603bf0db3e792567dfdcb",
+          "name": "Vijay Easwar",
+          "linkedinId": "vijay-easwar"
+        }
+      },
+      {
+        "candidate_name": "Thomas Emmerling",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/thomas-emmerling-phd-cfa%C2%AE-cva%C2%AE-a09b242a",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "The candidate has experience in investment banking and M&A advisory but across a broad set of industries without specific mention of healthcare or its sub-verticals.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "No evidence of direct involvement or leadership in healthcare M&A or related transactions is provided.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "No indication of familiarity with healthcare-specific metrics, regulatory frameworks, or value creation strategies.",
+            "score": 0.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "No information about possessing an MBA degree from a U.S. university is provided.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "Has senior associate and partner roles in investment banking and M&A advisory with multiple years of experience, satisfying this criterion.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796f0d173bf14921fbcbd1e",
+          "name": "Thomas Emmerling",
+          "linkedinId": "thomas-emmerling-phd-cfa%C2%AE-cva%C2%AE-a09b242a"
+        }
+      },
+      {
+        "candidate_name": "Rahul Bammi",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/rahul-bammi",
+        "soft_scores": [
+          {
+            "criteria_name": "healthcare_investment_banking_experience",
+            "reasoning": "The candidate has experience at Quadria Capital, a healthcare-focused investment firm investing in high-growth healthcare companies across South Asia and Southeast Asia, and also has prior M&A advisory experience at KPMG India specifically involving M&A advisory services. While the experience includes healthcare focus and investment banking/M&A advisory exposure, the candidate's experience includes both advisory and investment roles.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "healthcare_ma_transactions",
+            "reasoning": "The candidate worked as an investment professional at Quadria Capital and did M&A advisory at KPMG working on due diligence and transactions. However, explicit evidence of leading or directly contributing specifically to healthcare M&A or recapitalizations is implied but not clearly detailed.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "healthcare_metrics_knowledge",
+            "reasoning": "There is no explicit mention of healthcare-specific metrics, regulatory frameworks, or value creation strategy knowledge such as payer-provider integration or RCM optimization. The candidate has experience in healthcare investing but no direct mention of specialized healthcare metrics.",
+            "score": 3.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "mba_us_university",
+            "reasoning": "The candidate is currently an MBA candidate at The Wharton School, which is a U.S. university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "two_plus_years_banking",
+            "reasoning": "The candidate has experience as a Summer Trainee at Kotak Mahindra Bank in investment banking, AVP at Elevation Capital, and Analyst at KPMG in deal advisory, in addition to an investment professional role at Quadria Capital. This cumulative experience across M&A advisory and investment roles likely exceeds two years.",
+            "passes": true
+          }
+        ],
+        "final_score": 53.333333333333336,
+        "raw_data": {
+          "_id": "67953f4ef9f986ea7fb85992",
+          "name": "Rahul Bammi",
+          "linkedinId": "rahul-bammi"
+        }
+      }
+    ]
+  }
+}

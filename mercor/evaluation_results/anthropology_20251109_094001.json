@@ -1,0 +1,442 @@
+{
+  "config_path": "anthropology.yml",
+  "timestamp": "2025-11-09T09:40:01.767301",
+  "object_ids": [
+    "6794945a3eff0c142a77c32b",
+    "6794ee260db3e79256739a49",
+    "6794a0b373bf14921fa63da6",
+    "6796973b0db3e79256833d96",
+    "67954b668a14699f1605226d",
+    "67970ed27e0084c5fa84a548",
+    "6795bf0852a365d116835ed3",
+    "6794b87c7e0084c5fa6e8581",
+    "679592a98a14699f16079f87",
+    "6795da9f3e76d5b5872c14eb"
+  ],
+  "evaluation_result": {
+    "config_name": "anthropology",
+    "num_candidates": 10,
+    "average_final_score": 8.000000000000002,
+    "average_soft_scores": [
+      {
+        "criteria_name": "academic_output_quality",
+        "reasoning": null,
+        "average_score": 6.3
+      },
+      {
+        "criteria_name": "ethnographic_methods_expertise",
+        "reasoning": null,
+        "average_score": 7.2
+      },
+      {
+        "criteria_name": "applied_anthropology_experience",
+        "reasoning": null,
+        "average_score": 6.6
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "phd_in_relevant_field",
+        "reasoning": null,
+        "pass_rate": 1.0
+      },
+      {
+        "criteria_name": "recent_phd_program",
+        "reasoning": null,
+        "pass_rate": 0.1
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Flavien Ganter",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/flavien-ganter-4624513a",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate is a PhD student in Sociology with research assistant experience but no explicit mention of ethnographic methods or substantial fieldwork in the summary provided.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate has teaching, research assistant experience, and editorial board membership, indicating some academic involvement, but no explicit mention of publications or conference presentations on anthropology or sociology topics related to migration or cultural identity.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "No explicit mention of applying anthropological theory to real-world issues such as labor migration or cultural identity; focus is on sociology with some research assistance to noted sociologists.",
+            "score": 3.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate is a PhD student in Sociology at Columbia University, a distinguished program in the relevant field.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "No explicit start date of the PhD program is provided, but teaching assistant positions date back to Spring 2021, indicating the program likely started more than 3 years ago from 2025, thus not meeting the 'started within last 3 years' requirement.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67954b668a14699f1605226d",
+          "name": "Flavien Ganter",
+          "linkedinId": "flavien-ganter-4624513a"
+        }
+      },
+      {
+        "candidate_name": "Laura Hornig",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/laura-hornig",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate has conducted extensive fieldwork in mainland Southeast Asia, specifically Myanmar, focusing on complex social and cultural dynamics including migration and labor contexts, demonstrating strong ethnographic expertise.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate completed a PhD at the Max Planck Institute with research outputs implied but no explicit mention of publications or conference presentations; the high-level research environment suggests good academic output.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Candidate applies anthropological theory to practical contexts like labor migration, economic processes, and policy evaluation, showing clear interdisciplinary and applied experience.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate holds a completed PhD in Social Anthropology from the Max Planck Institute for Social Anthropology, a distinguished research institution.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "Candidate completed the PhD about a decade ago, so the program did not start within the last three years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67970ed27e0084c5fa84a548",
+          "name": "Laura Hornig",
+          "linkedinId": "laura-hornig"
+        }
+      },
+      {
+        "candidate_name": "Kiat-Jin Lee",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/kiat-jin-lee-6103575",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate's summary does not explicitly mention ethnographic methods or significant fieldwork/case study research involving cultural, social, or economic systems, although they are engaged in sociology and migration topics. Without explicit mention, a moderate score is appropriate.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate has published in reputable journals and edited volumes, holds editorial roles, and is completing a book manuscript, demonstrating solid and strong academic output in sociological topics related to migration and culture.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate focuses on sociology of education, social stratification, political economy, race and ethnicity, urban sociology, transnational migration, and has practical engagements through fellowships and editorial work, showing applied theoretical work relevant to migration and labor, though more from sociological than anthropological stance.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate holds a PhD in Sociology from The New School for Social Research, a distinguished program, which is relevant to anthropology and sociology criteria.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The candidate received their PhD degree in 2007, which is not within the last 3 years and therefore does not meet the recent PhD program criterion.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794b87c7e0084c5fa6e8581",
+          "name": "Kiat-Jin Lee",
+          "linkedinId": "kiat-jin-lee-6103575"
+        }
+      },
+      {
+        "candidate_name": "Emanuelle Levinson",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/emanuelle-levinson",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate has research roles focused on refugees, asylum seekers, and social inequalities, indicating practical involvement with cultural and social issues. However, no explicit mention of ethnographic methods or detailed fieldwork.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate holds a PhD from Humboldt University and master's degrees and has several research positions and an academic appointment, indicating solid academic output. However, no direct mention of published papers or conference presentations is provided.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Candidate applies sociological expertise in practical roles at the U.S. Department of State working with migration and social inequalities, consistent with applying theory in an interdisciplinary and real-world context.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate has a completed PhD in Sociology from Humboldt University of Berlin, a distinguished international institution, which is highly relevant.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "No specific start date for the PhD is given, but given the candidate's multiple years of postdoctoral employment and the professional summary indicating 3+ years of work experience, it's unlikely the PhD started within the last 3 years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679592a98a14699f16079f87",
+          "name": "Emanuelle Levinson",
+          "linkedinId": "emanuelle-levinson"
+        }
+      },
+      {
+        "candidate_name": "Dilys Amoabeng",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/dilys-amoabeng-5b7079240",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate has several years of expertise in ethnographic research, particularly among middle-class urban populations, indicating strong practical experience in ethnographic methods.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The summary does not specify published papers or conference presentations explicitly; while the candidate has a strong academic background and teaching experience, specific evidence of academic output quality is limited in the data provided.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate applies anthropological perspectives in topics related to gender, urbanization, middle class, and marriage with involvement in training and social change projects, showing applied experience though not explicitly on labor migration.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate is pursuing a PhD in Anthropology at the University of Amsterdam, a distinguished program in a relevant field.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "No explicit start date for the PhD is given, but the candidate is described as PhDc as of at least 2017; it is now 2025 so the program presumably started more than 3 years ago.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794945a3eff0c142a77c32b",
+          "name": "Dilys Amoabeng",
+          "linkedinId": "dilys-amoabeng-5b7079240"
+        }
+      },
+      {
+        "candidate_name": "Michele Wisdahl",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/michele-wisdahl-02979399",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate is completing a PhD thesis involving Brazilian historical anthropology and has experience designing and delivering modules on ethnographic projects and global social issues, indicating expertise in ethnographic methods with substantial cultural research focus.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate collaborates on various Brazil-related projects and publications but no explicit mention of published papers, working papers, or conference presentations; likely has some academic output but not strongly evidenced.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "While research interests include urban anthropology and class related aspects, there is no direct evidence of applied anthropology experience specifically in migration or labor contexts or interdisciplinary real-world projects in the description.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate is completing a PhD in Anthropology at the University of St. Andrews, a distinguished program, so this criterion is clearly met.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The candidate is currently finishing the PhD thesis, but there is no information on when the PhD started; given the depth of experience, it is unlikely the program started within the last 3 years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794a0b373bf14921fa63da6",
+          "name": "Michele Wisdahl",
+          "linkedinId": "michele-wisdahl-02979399"
+        }
+      },
+      {
+        "candidate_name": "Joseph Lanning",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/joseph-lanning-1744047",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate has a PhD with focus in Ecological Anthropology and has decades of partnerships working in agroecology and sustainability with smallholder farmers in Malawi, indicating substantial fieldwork and ethnographic methods expertise.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "No specific publications, working papers, or conference presentations are mentioned, so it is unclear how strong the academic output is despite the candidate's long career in academia.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Candidate applies anthropological knowledge to real-world contexts such as agroecology, sustainability, and smallholder farming in Africa, demonstrating strong applied experience, though not explicitly in labor migration or cultural identity, but related applied contexts are evident.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate holds a PhD in Anthropology from a distinguished program at University of Georgia, which is a relevant field and recognized institution.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "No information provided about when the PhD was started; given the candidate's decades of experience and current senior academic titles, the PhD program is clearly not recent.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794ee260db3e79256739a49",
+          "name": "Joseph Lanning",
+          "linkedinId": "joseph-lanning-1744047"
+        }
+      },
+      {
+        "candidate_name": "Hyemin Lee",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/hyemin-lee-anthro",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate has strong ethnographic research skills demonstrated by their work as a research assistant and lab manager on projects involving police-civilian interactions, as well as ethnographic fieldwork supported by Wenner-Gren Foundation funding.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "No explicit mention of publications or conference presentations in the provided data, but the candidate has held prestigious fellowships and assistantships which imply active scholarly engagement. However, due to lack of explicit mention of publications, score is slightly diminished.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate has practical applied experience advising research on Korean Ginseng culture (an intangible cultural heritage), and worked on projects related to police-civilian interactions, indicating applied anthropology in social and cultural contexts.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate is a Ph.D. candidate in Anthropology at New York University, a distinguished program.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The candidate holds a 2024-2025 Dean's Dissertation Fellowship, suggesting the PhD program is recent (within the last 3 years).",
+            "passes": true
+          }
+        ],
+        "final_score": 80.00000000000001,
+        "raw_data": {
+          "_id": "6795bf0852a365d116835ed3",
+          "name": "Hyemin Lee",
+          "linkedinId": "hyemin-lee-anthro"
+        }
+      },
+      {
+        "candidate_name": "Sloan Dobson (Talbot)",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/sloantalbot",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate has qualitative research experience including multiple projects with interview data collection and coding (e.g., refugee displacement study with 40 semi-structured interviews), though their primary training and work is in sociology rather than anthropology specifically. This indicates good ethnographic methodological expertise.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate is a PhD candidate with teaching and research assistant roles, and involvement in literature reviews and manuscript preparation, but no explicit mention of publications or conference presentations is provided. Thus, academic output quality is inferred as moderate.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Their research focuses on social categories and identity in higher education, and they have engaged in interdisciplinary applied work involving refugee displacement and children's experience with diabetes, showing conceptual depth and practical relevance.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate is a PhD candidate in Sociology at Emory University, a distinguished program, which meets the requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The start date of the PhD program is not specified. Given the depth of activities (doctoral candidate, instructor of record, graduate assistantships), it is unlikely the PhD program started within the last 3 years. Therefore, the candidate likely does not meet this criterion.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795da9f3e76d5b5872c14eb",
+          "name": "Sloan Dobson (Talbot)",
+          "linkedinId": "sloantalbot"
+        }
+      },
+      {
+        "candidate_name": "Kevin Caffrey",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/kevin-caffrey-641794137",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate has demonstrated extensive expertise in ethnography as indicated by skills listing ethnography, qualitative & quantitative research methodologies, and cultural awareness. Academic roles involving ethnographic research support strong capability.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate has publications and academic publishing experience noted across numerous positions, indicating strong academic output. Work at multiple universities and leadership roles reinforce this strength.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Experience spans applied anthropology in interdisciplinary and real-world contexts such as politics, culture, migration, and development-related policy analysis. Demonstrated conceptual depth and practical relevance through academic leadership and engagement in relevant topics.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate earned a PhD in Anthropology from The University of Chicago, a distinguished program in anthropology.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "There is no indication that the candidate's PhD program started within the last 3 years. Considering the current professional roles and academic experience, the PhD is likely completed well before that.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796973b0db3e79256833d96",
+          "name": "Kevin Caffrey",
+          "linkedinId": "kevin-caffrey-641794137"
+        }
+      }
+    ]
+  }
+}

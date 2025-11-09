@@ -1,0 +1,387 @@
+{
+  "config_path": "mathematics_phd.yml",
+  "timestamp": "2025-11-09T09:41:14.468940",
+  "object_ids": [
+    "6796e45a3eff0c142a8bfb99",
+    "6795b664a1a09a48feb16be6",
+    "6795f1f9a1a09a48feb3abd2",
+    "67958c89a1a09a48feaff159",
+    "6795562a8d90554e606a3429",
+    "6795578c52a365d1167f62de",
+    "679546908d90554e6069a320",
+    "6794eee27e0084c5fa70a2ac",
+    "6794ef4e8a14699f16020aaa",
+    "6795187ef9f986ea7fb6e403"
+  ],
+  "evaluation_result": {
+    "config_name": "mathematics_phd",
+    "num_candidates": 10,
+    "average_final_score": 7.5,
+    "average_soft_scores": [
+      {
+        "criteria_name": "mathematical_modeling_proficiency",
+        "reasoning": null,
+        "average_score": 8.4
+      },
+      {
+        "criteria_name": "research_expertise_math",
+        "reasoning": null,
+        "average_score": 8.25
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "phd_math_statistics",
+        "reasoning": null,
+        "pass_rate": 0.4
+      },
+      {
+        "criteria_name": "undergraduate_location_math",
+        "reasoning": null,
+        "pass_rate": 0.2
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Marius Ionescu",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/marius-ionescu-36216891",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate holds a Ph.D. in Mathematics from University of Iowa and has published multiple papers in prestigious mathematics journals. They have also actively submitted NSF and Simons Foundation grant proposals, indicating strong research expertise in mathematics, especially in statistics and applied mathematics.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "The candidate has demonstrated strong proficiency in complex algorithm development, coding numerical algorithms in C and Matlab, supervising computational research projects, and applying mathematical tools to solve real-world problems. Their experience includes teaching proof-intensive courses and developing software tools, reflecting high proficiency in mathematical modeling and problem-solving.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "The undergraduate institution is not explicitly stated, but the candidate obtained a Master's from Universitatea Transilvania Din Brașov (Romania). There is no evidence of undergraduate studies in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate earned a Ph.D. in Mathematics from the University of Iowa, which is a reputable U.S. university but not usually considered a top-tier institution compared to Ivy League or similar top U.S. universities.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796e45a3eff0c142a8bfb99",
+          "name": "Marius Ionescu",
+          "linkedinId": "marius-ionescu-36216891"
+        }
+      },
+      {
+        "candidate_name": "Guanning Zhang",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/guanningzhang",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate has over 5 years of research and analytical experience in mathematical modeling and quantitative research, with a focus on Partial Differential Equations and data science integration. While no explicit mention of peer-reviewed publications was provided, the extensive research experience and PhD in Mathematics suggest a strong research profile in applied mathematics relevant to statistical inference and stochastic processes.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "The candidate exhibits strong proficiency in mathematical modeling and problem-solving, demonstrated by experience in PDEs, application of machine learning models, and work in quantitative finance and risk assessment. The mention of proof-based research in a PhD program implies competency in rigorous mathematical reasoning.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "The candidate completed undergraduate studies in Mathematics and Economics at the University of Delaware in the United States.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate holds a PhD in Mathematics from The George Washington University, which is considered a leading U.S. university.",
+            "passes": true
+          }
+        ],
+        "final_score": 75.0,
+        "raw_data": {
+          "_id": "6795b664a1a09a48feb16be6",
+          "name": "Guanning Zhang",
+          "linkedinId": "guanningzhang"
+        }
+      },
+      {
+        "candidate_name": "Chelsea Lewis",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/chelsea-lewis-0a819557",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate has research experience related to mathematical modeling of infectious diseases and statistical research methods, supported by a prestigious NSF-funded fellowship. However, explicit peer-reviewed publications or preprints are not mentioned.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "Demonstrated proficiency in data analysis, modeling using ODEs and SDEs, and algorithmic problem-solving with programming in several relevant tools (Python, Matlab, R). Experience includes building mathematical models for real-world biological problems.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "The candidate's undergraduate location is not specified in the provided information.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate holds a PhD in Mathematics from University of Tennessee, Knoxville, which is a recognized U.S. university but not typically ranked among the top-tier research universities nationally.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795f1f9a1a09a48feb3abd2",
+          "name": "Chelsea Lewis",
+          "linkedinId": "chelsea-lewis-0a819557"
+        }
+      },
+      {
+        "candidate_name": "Paola Allegrini",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/paola-allegrini-444345172",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "Candidate has a PhD in Applied Mathematics with research involving development and analysis of numerical methods, participation in conferences, and submissions to scientific journals, demonstrating solid research expertise in applied mathematics and statistical inference.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "Extensive experience in mathematical modeling, proof-based reasoning, algorithm design, and implementation using a variety of tools (Python, Matlab, Freefem) with applications in fluid dynamics, protein processes, and numerical analysis shows above average proficiency.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "There is no information about undergraduate studies location, and it does not appear to be in the U.S., U.K., or Canada based on data provided.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "PhD was awarded by Université Paul Sabatier Toulouse III, a French university, not a top U.S. university.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795578c52a365d1167f62de",
+          "name": "Paola Allegrini",
+          "linkedinId": "paola-allegrini-444345172"
+        }
+      },
+      {
+        "candidate_name": "Paola Allegrini",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/paola-allegrini",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate holds a PhD in Applied Mathematics, has authored scientific papers, and presented at math conferences, indicating strong research expertise in applied mathematics and statistics.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "The candidate demonstrated proficiency in developing numerical methods and mathematical modeling, including work on Euler and Navier-Stokes equations and simulations in Python, as well as algorithmic problem-solving in applied contexts.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "There is no evidence that the candidate completed undergraduate studies in the U.S., U.K., or Canada; degrees are from European institutions.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate holds a PhD in Applied Mathematics from Université Paul Sabatier Toulouse III, a French university, not a top U.S. university.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679546908d90554e6069a320",
+          "name": "Paola Allegrini",
+          "linkedinId": "paola-allegrini"
+        }
+      },
+      {
+        "candidate_name": "Paul J.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/paul-j-172b678",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate has extensive peer-reviewed publications in top-ranked journals, grant-supported cutting-edge probability and statistics research, and editorial experience, indicating outstanding research expertise in mathematics and statistics.",
+            "score": 10.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "The candidate demonstrates strong proficiency in mathematical modeling and algorithmic problem-solving, evidenced by skills in Probability, Statistical Modeling, Neural Networks, and practical application in quantitative finance involving algorithm prototyping and testing.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "The candidate's undergraduate location is not specified, so it cannot be confirmed if the undergraduate studies were completed in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate holds a PhD in Mathematics from UCLA, a top U.S. university, which meets the requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794ef4e8a14699f16020aaa",
+          "name": "Paul J.",
+          "linkedinId": "paul-j-172b678"
+        }
+      },
+      {
+        "candidate_name": "Fredrik Fryklund",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/fredrik-fryklund-72bba166",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "Candidate has a PhD in applied and computational mathematics, postdoctoral research experience at prestigious institutions (Uppsala University, Courant Institute), and has completed a master's thesis in applied and computational mathematics. This indicates strong research expertise with publications likely available.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "PhD and postdoctoral experience in applied and computational mathematics, along with a master's specialization in computation and simulation, indicate good proficiency in mathematical modeling, proof-based reasoning, and algorithmic problem-solving.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "Undergraduate education details are not explicitly provided. Only master's degree from Lund University (Sweden) is mentioned; no evidence of undergraduate studies in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "Candidate holds a PhD in applied and computational mathematics but this was conducted outside the U.S. (Kungliga Tekniska högskolan), not at a top U.S. university.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794eee27e0084c5fa70a2ac",
+          "name": "Fredrik Fryklund",
+          "linkedinId": "fredrik-fryklund-72bba166"
+        }
+      },
+      {
+        "candidate_name": "Brian Hepler",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/brain-helper",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "Candidate has a PhD in Mathematics with 12+ years of experience and multiple peer-reviewed publications, along with international conference presentations, indicating strong research expertise in mathematics, though the focus is on topology rather than statistics or stochastic processes.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "Candidate demonstrates high proficiency in abstract modeling, proof-based reasoning, and translating theoretical concepts into practical algorithms, supported by teaching and research experience in areas like algebraic topology and data science.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "Candidate completed undergraduate studies at Boston University, which is a U.S. institution.",
+            "passes": true
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "Candidate holds a PhD in Mathematics from Northeastern University, a well-regarded U.S. university. However, the specialization is in algebraic topology and related fields, not specifically in statistics or stochastic processes as required.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795187ef9f986ea7fb6e403",
+          "name": "Brian Hepler",
+          "linkedinId": "brain-helper"
+        }
+      },
+      {
+        "candidate_name": "Matthew McMillan",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/matthew-mcmillan-611276ab",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate holds a PhD in Mathematics from UCLA, has research in quantum topology, algebraic structures, symplectic geometry, and plasma physics, with multiple published results and presentations, demonstrating strong research expertise in pure and applied mathematics.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "The candidate has developed computational models for stellarator physics and plasma diagnostics, involving complex mathematical modeling and algorithmic problem-solving, indicating excellent proficiency in mathematical modeling and proof-based reasoning.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "There is no explicit mention of where the candidate completed their undergraduate studies, so it is unclear if they completed undergraduate studies in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate has a PhD in Mathematics from UCLA, which is a top U.S. university, satisfying the requirement for a PhD in Mathematics (statistics is not required).",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795562a8d90554e606a3429",
+          "name": "Matthew McMillan",
+          "linkedinId": "matthew-mcmillan-611276ab"
+        }
+      },
+      {
+        "candidate_name": "Forrest K.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/forrest-k-423452115",
+        "soft_scores": [
+          {
+            "criteria_name": "research_expertise_math",
+            "reasoning": "The candidate has a PhD in Mathematics and extensive research background in applied mathematics and mathematical physics, including partial differential equations and quantum mechanics. They have presented research findings in seminars and international conferences. The information mentions substantial original research work, indicating strong research expertise.",
+            "score": 8.5
+          },
+          {
+            "criteria_name": "mathematical_modeling_proficiency",
+            "reasoning": "The candidate demonstrates proficiency in mathematical modeling, scientific computation, proof-based reasoning, and problem solving. They have worked in areas such as PDE analysis, quantum mechanics, optimal estimation (Kalman filtering), and computational astrophysics, showing strong applied and theoretical skills.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "undergraduate_location_math",
+            "reasoning": "Undergraduate location is not explicitly specified in the candidate information, so it cannot be confirmed that undergraduate studies were completed in the U.S., U.K., or Canada.",
+            "passes": false
+          },
+          {
+            "criteria_name": "phd_math_statistics",
+            "reasoning": "The candidate holds a PhD in Mathematics from Georgia Institute of Technology, which is a top U.S. university, fulfilling this criterion.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67958c89a1a09a48feaff159",
+          "name": "Forrest K.",
+          "linkedinId": "forrest-k-423452115"
+        }
+      }
+    ]
+  }
+}

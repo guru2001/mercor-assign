@@ -1,0 +1,442 @@
+{
+  "config_path": "mechanical_engineers.yml",
+  "timestamp": "2025-11-09T09:41:30.443212",
+  "object_ids": [
+    "679730893e76d5b5873825f9",
+    "679617a98d90554e60712de2",
+    "6795f53da1a09a48feb3cf21",
+    "679716498a14699f16151eed",
+    "679677eb7e0084c5fa7e78f5",
+    "679684fd3eff0c142a88669d",
+    "6796d0d43eff0c142a8b4ebf",
+    "67963cf67e0084c5fa7c6f3f",
+    "6796ddfc3e76d5b58735186e",
+    "6795de5d3e76d5b5872c37fd"
+  ],
+  "evaluation_result": {
+    "config_name": "mechanical_engineers",
+    "num_candidates": 10,
+    "average_final_score": 54.333333333333336,
+    "average_soft_scores": [
+      {
+        "criteria_name": "domain_specialization_mechanical",
+        "reasoning": null,
+        "average_score": 7.6
+      },
+      {
+        "criteria_name": "product_lifecycle_involvement",
+        "reasoning": null,
+        "average_score": 8.5
+      },
+      {
+        "criteria_name": "cad_simulation_tools_experience",
+        "reasoning": null,
+        "average_score": 7.3
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "three_plus_years_mechanical",
+        "reasoning": null,
+        "pass_rate": 1.0
+      },
+      {
+        "criteria_name": "higher_degree_mechanical",
+        "reasoning": null,
+        "pass_rate": 0.7
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Joseph Gardner",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/joseph-j-gardner",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Extensive experience with SolidWorks CAD noted across multiple roles. However, no direct mention of ANSYS or other mechanical simulation tools specifically like COMSOL. Overall strong CAD skills but lacks explicit simulation tool experience like ANSYS.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate has been responsible for all phases including design, purchasing, prototyping, testing, production support, and customer liaison across multiple roles indicating comprehensive product lifecycle involvement.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Experience includes tool and machine design, thermal system heater design, fluid systems like paint mixers and pumps, and exhaust system components, showing a broad mechanical engineering domain knowledge. Thermal system design and testing was specifically mentioned at Watlow, fulfilling the thermal systems aspect.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds a Bachelor's degree in Mechanical Engineering from University of Illinois at Urbana-Champaign, an accredited university. No higher degree (like MS or PhD) in Mechanical Engineering noted.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Multiple professional mechanical engineering roles across various companies spanning more than three years, clearly meeting the experience requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796d0d43eff0c142a8b4ebf",
+          "name": "Joseph Gardner",
+          "linkedinId": "joseph-j-gardner"
+        }
+      },
+      {
+        "candidate_name": "Chirag Thummar",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/chirag-thummar-a0234078",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has extensive experience with CAD tools like SolidWorks and NX, including CAD and mold flow analysis, and has performed FEA related to fluid dynamics and heat transfer, indicating proficient use of mechanical simulation tools.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate has demonstrated involvement from initial concept and design to prototyping, production, testing, and release in multiple roles, showing good end-to-end product lifecycle experience.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Experience includes thermal system simulations, FEA of fluid dynamics and heat transfer, design of hydraulic and mechanical systems, and involvement in mechanical manufacturing and quality processes, indicating strong domain specialization.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds a Master's degree in Mechanical Engineering Related Technologies from California State University - Los Angeles, fulfilling the requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has multiple years of professional mechanical engineering experience including senior roles, confirming over three years of relevant experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 80.00000000000001,
+        "raw_data": {
+          "_id": "67963cf67e0084c5fa7c6f3f",
+          "name": "Chirag Thummar",
+          "linkedinId": "chirag-thummar-a0234078"
+        }
+      },
+      {
+        "candidate_name": "Jose R. Gonzalez",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/josergonzalezphd13",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has extensive experience with Finite Element Analysis (FEA) and structural mechanics simulation analysis, which implies proficiency with simulation tools similar to ANSYS. Although SolidWorks is not explicitly named, extensive 3D modeling and mechanical design work strongly indicates CAD tool expertise.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "The candidate has led product development efforts through all phases from concept, 3D modeling, prototyping, testing, validation, and manufacturing in multiple roles, demonstrating clear involvement throughout the entire product lifecycle.",
+            "score": 10.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "The candidate specializes in structural mechanics, FEA, robotics, and also has involvement with automated medical devices, robotics, wafer handling, and electromechanical systems. They have led thermal system simulation efforts and have deep expertise in structural analysis and mechanical design.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds a Ph.D. in Mechanical Engineering as explicitly stated multiple times in their experience sections.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has extensive professional experience over many years across various companies in mechanical engineering, product development, design, and analysis far exceeding three years.",
+            "passes": true
+          }
+        ],
+        "final_score": 93.33333333333333,
+        "raw_data": {
+          "_id": "6795de5d3e76d5b5872c37fd",
+          "name": "Jose R. Gonzalez",
+          "linkedinId": "josergonzalezphd13"
+        }
+      },
+      {
+        "candidate_name": "RASOUL ARYAN",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/rasoul-aryan-62207148",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has strong experience with CAD tools such as SolidWorks and Autodesk Inventor. However, there is no specific mention of mechanical simulation tools like ANSYS or COMSOL in the information provided.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate shows involvement in product R&D, design, manufacturing, and testing phases, with experience in prototyping and multidisciplinary collaboration, indicating good exposure to multiple stages of the product lifecycle.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Candidate has experience in thermal management and engine combustion optimization, which align with thermal systems. Also, expertise includes product design and mechanical systems but no explicit detailed specialization in structural analysis or fluid dynamics beyond engine-related domains.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds a Doctorate in Mechanical Engineering from an accredited university (National Technical University 'Kharkiv Polytechnic Institute').",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has multiple relevant job roles over years, including researcher, mechanical engineer, and design engineer positions indicating well over three years of professional mechanical engineering experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 73.33333333333334,
+        "raw_data": {
+          "_id": "6795f53da1a09a48feb3cf21",
+          "name": "RASOUL ARYAN",
+          "linkedinId": "rasoul-aryan-62207148"
+        }
+      },
+      {
+        "candidate_name": "Alireza Nemati",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/alireza-nemati-8116b390",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has extensive experience with SolidWorks and AutoCAD, confirming strong CAD proficiency. However, there is no explicit mention of experience with mechanical simulation tools like ANSYS.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate has worked on R&D projects involving design and prototyping, with a focus on design for manufacturing and cost reductions across multiple manufacturing methods, indicating involvement across multiple stages of the product lifecycle.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Candidate specializes broadly in mechanical design engineering including systems, machines, thermal system designs, and has led projects involving custom machines and automated assembly, indicating strong domain specialization in mechanical engineering but no explicit mention of thermal system simulations or fluid dynamics specifically.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds a Doctorate in Mechanical Engineering from Sharif University Of Technology, an accredited institution.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has over 8 years of professional experience in mechanical design engineering roles.",
+            "passes": true
+          }
+        ],
+        "final_score": 73.33333333333334,
+        "raw_data": {
+          "_id": "679617a98d90554e60712de2",
+          "name": "Alireza Nemati",
+          "linkedinId": "alireza-nemati-8116b390"
+        }
+      },
+      {
+        "candidate_name": "Jeff Midday",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jeffmidday",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has experience with finite element and thermal analysis, which implies use of mechanical simulation tools. Machine design and manufacturing technology foundation suggests CAD tool usage, though SolidWorks and ANSYS are not explicitly named.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate has led projects from design through prototyping and manufacturing readiness. Managed new product development, capital acquisitions, and strategic programs including manufacturing transitions.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Candidate has expertise in thermal analysis, finite element analysis, mechatronics, manufacturing processes, and machine design. Also led thermal system simulations and mechanical assembly projects, showing strong domain specialization.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds both a Bachelor's and a Master's degree in Mechanical Engineering from accredited universities.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has multiple roles as Mechanical Engineer and Engineering Manager with extensive related experience well beyond three years.",
+            "passes": true
+          }
+        ],
+        "final_score": 83.33333333333334,
+        "raw_data": {
+          "_id": "679677eb7e0084c5fa7e78f5",
+          "name": "Jeff Midday",
+          "linkedinId": "jeffmidday"
+        }
+      },
+      {
+        "candidate_name": "vivekanandan Sivakumar",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/vivekanandan-sivakumar-25467829",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has strong experience with CAD tools such as Creo and AutoCAD. However, there is no explicit mention of SolidWorks or mechanical simulation tools like ANSYS or COMSOL in the provided information.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate demonstrates involvement in end-to-end product lifecycle including new product design and development, prototype approvals, manufacturing support, and project management from planning to execution.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Candidate has experience in thermal analyses, stress, fluid analyses, and mechanical design projects, indicating solid domain knowledge in thermal systems, fluid dynamics, and structural analysis.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds an MBA in Operations but no higher degree specifically in Mechanical Engineering is mentioned.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has multiple roles spanning several years as Mechanical Engineer III, Senior Mechanical Engineer and related positions indicating more than three years of experience in mechanical design and product development.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679684fd3eff0c142a88669d",
+          "name": "vivekanandan Sivakumar",
+          "linkedinId": "vivekanandan-sivakumar-25467829"
+        }
+      },
+      {
+        "candidate_name": "Jason Scherer",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/schererj",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "The candidate has explicit experience with SolidWorks and Autodesk Inventor for CAD modeling, as well as LabVIEW and C++ development. However, there is no direct mention of ANSYS or COMSOL mechanical simulation tools, though heat transfer and thermal system analyses are mentioned.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Experience shows participation in concept modeling, design, prototyping, testing, and deployment of mechanical and electromechanical systems including additive manufacturing and mechanical design for thermal and magnetic probe stations, supporting full product development lifecycle.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "The candidate has worked on thermal system analyses, heat transfer analysis, mechanical design, and prototyping of electromechanical components. Also involved with structural design aspects in vehicle systems and cranes, showing solid domain specialization.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "The candidate holds an MBA, but there is no mention of a higher degree specifically in Mechanical Engineering.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "The candidate has extensive experience as a mechanical engineer and in related roles from multiple companies, clearly exceeding three years of professional experience in mechanical design and product development.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796ddfc3e76d5b58735186e",
+          "name": "Jason Scherer",
+          "linkedinId": "schererj"
+        }
+      },
+      {
+        "candidate_name": "Goran Jovičić",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/goranjovicic",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has extensive experience with 3D CAD/CAM/CAE software, including CAD design and simulation tools relevant to mechanical engineering applications.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate has demonstrated involvement from concept through commercialization and prototyping phases in multiple roles involving product development and testing.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Candidate shows specialization in mechanical engineering areas including medical devices, automotive components, and advanced mechanical systems, with exposure to structural design and some involvement with thermal systems.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate holds a Doctorate degree in Mechanical Engineering from an accredited university (Faculty of Technical Sciences, University of Novi Sad).",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has multiple years of professional experience across various companies in mechanical design, product development, and engineering roles clearly exceeding three years.",
+            "passes": true
+          }
+        ],
+        "final_score": 76.66666666666666,
+        "raw_data": {
+          "_id": "679716498a14699f16151eed",
+          "name": "Goran Jovičić",
+          "linkedinId": "goranjovicic"
+        }
+      },
+      {
+        "candidate_name": "Jeff Kerr",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jeffdkerr",
+        "soft_scores": [
+          {
+            "criteria_name": "cad_simulation_tools_experience",
+            "reasoning": "Candidate has experience with SolidWorks and AutoCAD as CAD tools but there is no mention of mechanical simulation tools such as ANSYS or COMSOL.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "product_lifecycle_involvement",
+            "reasoning": "Candidate is involved in concept design, product development, prototyping, and has experience through multiple project phases including specification, design, integration, and commissioning indicating strong product lifecycle involvement.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "domain_specialization_mechanical",
+            "reasoning": "Candidate specializes in conceptual design, machine design, automation, and equipment specifications. However, there is no specific mention of thermal systems, fluid dynamics, structural analysis, or mechatronics.",
+            "score": 5.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "higher_degree_mechanical",
+            "reasoning": "Candidate has a BASc in Mechanical Engineering from University of Waterloo, an accredited university.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_mechanical",
+            "reasoning": "Candidate has extensive professional experience well beyond three years in mechanical design, product development, and systems engineering roles.",
+            "passes": true
+          }
+        ],
+        "final_score": 63.33333333333333,
+        "raw_data": {
+          "_id": "679730893e76d5b5873825f9",
+          "name": "Jeff Kerr",
+          "linkedinId": "jeffdkerr"
+        }
+      }
+    ]
+  }
+}

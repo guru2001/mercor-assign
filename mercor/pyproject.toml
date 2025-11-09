@@ -1,0 +1,14 @@
+[project]
+name = "mercor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "turbopuffer>=1.5.0",
+    "voyageai>=0.3.5",
+    "openai>=1.0.0",
+    "pyyaml>=6.0",
+    "requests>=2.31.0",
+    "sentence-transformers>=2.2.0",
+]

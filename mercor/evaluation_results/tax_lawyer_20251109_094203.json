@@ -1,0 +1,442 @@
+{
+  "config_path": "tax_lawyer.yml",
+  "timestamp": "2025-11-09T09:42:03.871458",
+  "object_ids": [
+    "67966d553e76d5b58731356a",
+    "67970fa78d90554e607a44b7",
+    "679493123e76d5b58720b7b2",
+    "67971d973e76d5b5873775f2",
+    "679616ca8a14699f160c17ae",
+    "6796e170a1a09a48febc6724",
+    "6795c008f9f986ea7fbd128d",
+    "67960df0f9f986ea7fbfd134",
+    "679542050db3e7925676c05a",
+    "6795f68c8d90554e6070073b"
+  ],
+  "evaluation_result": {
+    "config_name": "tax_lawyer",
+    "num_candidates": 10,
+    "average_final_score": 41.0,
+    "average_soft_scores": [
+      {
+        "criteria_name": "irs_audit_experience",
+        "reasoning": null,
+        "average_score": 5.2
+      },
+      {
+        "criteria_name": "corporate_transaction_experience",
+        "reasoning": null,
+        "average_score": 6.4
+      },
+      {
+        "criteria_name": "legal_writing_expertise",
+        "reasoning": null,
+        "average_score": 6.1
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "three_plus_years_experience",
+        "reasoning": null,
+        "pass_rate": 0.8
+      },
+      {
+        "criteria_name": "has_jd_degree",
+        "reasoning": null,
+        "pass_rate": 0.8
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Karlencia “Karlie” Calvin",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/karlencia-%E2%80%9Ckarlie%E2%80%9D-calvin-cpa-msat-b3061366",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "Candidate has extensive tax experience in various roles and has legally informed clients in taxation, but there is no explicit mention of advising on tax implications of corporate or financial transactions.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "No specific mention of handling IRS audits, disputes, or regulatory inquiries in the candidate's experience.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "Candidate has developed tax-related curriculum and courses and holds a JD in Taxation, suggesting good legal knowledge, but there is no explicit mention of drafting legal opinions or filings related to tax compliance.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate has a Doctor of Law - JD from Mitchell Hamline School Of Law, which is an accredited U.S. law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "Candidate has multiple tax and accounting roles spanning several years, including senior tax associate and tax manager positions. Although exact years of legal practice are not detailed, the JD is recent and current roles suggest limited practice as a lawyer for 3+ years is unclear.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67970fa78d90554e607a44b7",
+          "name": "Karlencia “Karlie” Calvin",
+          "linkedinId": "karlencia-%E2%80%9Ckarlie%E2%80%9D-calvin-cpa-msat-b3061366"
+        }
+      },
+      {
+        "candidate_name": "Berj D.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/berj-d-97142a96",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "Candidate has experience reviewing and editing contracts for corporate counsel, including nondisclosure, transportation, and vendor agreements, as well as drafting commercial real estate contracts. While this shows some involvement in corporate-related legal work, the experience specifically advising clients on tax implications of corporate or financial transactions is not explicitly stated.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "Candidate represents clients in a wide range of tax matters including audits and appeals, and has experience assisting attorneys with client matters before the IRS. This indicates solid involvement in IRS audit and dispute matters.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "Candidate conducts legal research and writes legal memorandums advising on tax compliance and contractual obligations. However, there is no explicit mention of authoring legal opinions related to federal tax code, though memorandums indicate competence in legal writing.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate has a JD from California Western School of Law.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "Candidate has multiple substantive legal roles including tax attorney, law clerk, and legal intern. The summary does not specify exact years, but multiple positions including professional roles suggest over three years of experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 69.99999999999999,
+        "raw_data": {
+          "_id": "679493123e76d5b58720b7b2",
+          "name": "Berj D.",
+          "linkedinId": "berj-d-97142a96"
+        }
+      },
+      {
+        "candidate_name": "Jonathan Éthier LL.M. Fisc.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jonathanethier",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "The candidate's summary indicates broad expertise in complex tax disputes involving corporations and trusts but does not specifically mention advising clients on tax implications of corporate or financial transactions, so score is moderate.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "The candidate assists clients at all stages of tax audits and disputes which aligns well with IRS audit experience, suggesting good experience in handling such regulatory inquiries.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "No explicit mention of drafting legal opinions on federal tax code matters or filings, but experience with legal proceedings and settlement negotiations implies some level of legal writing, so score is moderate to good.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "The candidate holds master's degrees from Canadian institutions but no mention of a JD degree from an accredited U.S. law school, so fails this criterion.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "The candidate holds partner and tax lawyer roles with reputable firms, implying over 3 years of law practice experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67971d973e76d5b5873775f2",
+          "name": "Jonathan Éthier LL.M. Fisc.",
+          "linkedinId": "jonathanethier"
+        }
+      },
+      {
+        "candidate_name": "Erin Sibley",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/erin-sibley-20133713",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "The candidate has experience as a tax associate and tax counsel in public accounting, international law firms, and financial services industry, indicating involvement with tax implications of corporate or financial transactions.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "While the candidate mentions handling complex layered rules and valuing precision in writing, no explicit reference is made to experience handling IRS audits or disputes in the summary or experience.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "The candidate highlights a focus on precise writing, producing clear client memos and practical guidelines, indicating good legal writing skills relevant to tax compliance.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "The candidate holds a JD from Boston College Law School, an accredited U.S. law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "The candidate has held multiple roles including tax associate and tax counsel at reputable firms and financial institutions, suggesting over three years of legal practice experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 63.33333333333334,
+        "raw_data": {
+          "_id": "679616ca8a14699f160c17ae",
+          "name": "Erin Sibley",
+          "linkedinId": "erin-sibley-20133713"
+        }
+      },
+      {
+        "candidate_name": "Aditi Ramesh",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/aditiar",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "Candidate provided business and transactional law services to corporations, including researching, analyzing and drafting bylaws, and drafting/reviewing agreements, demonstrating experience in corporate transactions related to tax implications.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "Candidate substantially contributed in litigating multi-million dollar tax controversies and researched tax liability compliance, indicating experience handling tax disputes, though specific IRS audit experience is not explicitly mentioned but is reasonably inferred.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "Candidate has written numerous motions for summary judgment and drafted legal documents including bylaws and agreements, showing substantial legal writing expertise in tax compliance and litigation.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate holds a JD degree from University Of The District Of Columbia David A. Clarke School Of Law, an accredited U.S. law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "Candidate has 3+ years of experience in corporate and individual income tax compliance, review, controversy, and litigation.",
+            "passes": true
+          }
+        ],
+        "final_score": 73.33333333333334,
+        "raw_data": {
+          "_id": "6795c008f9f986ea7fbd128d",
+          "name": "Aditi Ramesh",
+          "linkedinId": "aditiar"
+        }
+      },
+      {
+        "candidate_name": "Sharon Wildfang",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/sharonwildfang",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "Candidate has extensive experience in corporate income taxation, international tax planning, and state and federal tax compliance, suggesting strong involvement advising on tax implications of corporate and financial transactions.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "Candidate has handled tax audits and audit defense at state and federal levels, including representing clients in audit defenses and supervised related work, indicating significant IRS audit experience.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "The summary and roles indicate excellent written communication skills and experience authoring legal opinions on tax matters, supporting a high score in legal writing expertise.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate holds a J.D. degree as well as an LL.M. in Taxation, indicating possession of a JD degree from an accredited US law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "Candidate has more than 25 years of legal and tax practice experience, which clearly exceeds the three-year requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 90.0,
+        "raw_data": {
+          "_id": "67960df0f9f986ea7fbfd134",
+          "name": "Sharon Wildfang",
+          "linkedinId": "sharonwildfang"
+        }
+      },
+      {
+        "candidate_name": "BreAnna Albertson",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/breanna-albertson",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "The candidate has experience in corporate tax and small business planning, indicating some involvement with tax implications of business transactions, though no explicit mention of advising on complex corporate or financial transactions.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "There is no mention of direct experience handling IRS audits or disputes in the provided information.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "No explicit evidence of drafting legal opinions or filings related to tax compliance is provided; though the candidate works in tax advisory roles, legal writing experience is not clearly stated.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate holds a Juris Doctor degree from Gonzaga University School of Law, an accredited U.S. law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "The candidate graduated with JD in May 2023 and currently holds accounting and tax-related roles, but there is no indication of over three years of legal practice.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795f68c8d90554e6070073b",
+          "name": "BreAnna Albertson",
+          "linkedinId": "breanna-albertson"
+        }
+      },
+      {
+        "candidate_name": "Sean Peterson",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/sean-peterson-83325a39",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "The candidate’s experience focuses on tax preparation and representation in audits and tax disputes but does not specifically mention advising clients on tax implications of corporate or financial transactions.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "The candidate represents clients before the IRS in audits and assists taxpayers to resolve tax issues with IRS and state tax agencies, indicating good relevant experience.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "The candidate has experience writing bench memos, legal research and memo preparation, but there is no explicit mention of authoring formal legal opinions on federal tax code matters.",
+            "score": 5.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "The candidate has a JD degree from University Of Saint Thomas School Of Law, an accredited U.S. law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "The candidate’s professional history spans several years in tax-related roles including law clerk and tax professional, consistent with over three years of legal practice experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 53.333333333333336,
+        "raw_data": {
+          "_id": "679542050db3e7925676c05a",
+          "name": "Sean Peterson",
+          "linkedinId": "sean-peterson-83325a39"
+        }
+      },
+      {
+        "candidate_name": "Noah Simcoff",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/noah-simcoff-113b62a1",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "Candidate has robust tax compliance experience and has worked at several firms with tax consulting and corporate clients, which suggests above average experience advising on tax implications in corporate transactions though specific transaction details are not provided.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "The description mentions working at Andersen Tax and other tax-focused roles, but no explicit mention of handling IRS audits or disputes is made, so rating is moderate.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "Candidate has a JD and LL.M with experience in tax compliance and legal roles, likely involving legal writing, but there is no explicit mention of authoring legal opinions on tax compliance matters.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate holds a Doctor of Law (J.D.) from Fordham University School Of Law, an accredited U.S. law school.",
+            "passes": true
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "Candidate has multiple listed positions including Associate Attorney and Tax Senior roles, indicating over three years of legal practice experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 60.0,
+        "raw_data": {
+          "_id": "67966d553e76d5b58731356a",
+          "name": "Noah Simcoff",
+          "linkedinId": "noah-simcoff-113b62a1"
+        }
+      },
+      {
+        "candidate_name": "Alex Klyguine",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/alexklyguine",
+        "soft_scores": [
+          {
+            "criteria_name": "corporate_transaction_experience",
+            "reasoning": "Has extensive experience advising clients on tax implications related to corporate tax matters and working with private businesses and multi-national corporations, indicating exposure to corporate transaction tax issues.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "irs_audit_experience",
+            "reasoning": "No explicit mention of handling IRS audits or disputes; experience pertains primarily to Canadian tax litigation and CRA (Canadian Revenue Agency) disputes.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "legal_writing_expertise",
+            "reasoning": "As a tax lawyer involved in tax litigation and advising on complex tax matters, likely engaged in drafting legal opinions, but no direct mention of federal legal opinions on tax code.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_jd_degree",
+            "reasoning": "Candidate has a JD degree from York University - Osgoode Hall Law School in Canada, not a U.S. law school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_experience",
+            "reasoning": "Nearly a decade of experience in tax law practice, well above the 3+ years requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796e170a1a09a48febc6724",
+          "name": "Alex Klyguine",
+          "linkedinId": "alexklyguine"
+        }
+      }
+    ]
+  }
+}

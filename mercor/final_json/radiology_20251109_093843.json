@@ -1,0 +1,387 @@
+{
+  "config_path": "radiology.yml",
+  "timestamp": "2025-11-09T09:38:43.106952",
+  "object_ids": [
+    "679590853eff0c142a7f80bf",
+    "67968c397e0084c5fa7f7437",
+    "6796a0668a14699f1610f114",
+    "67949f3f8a14699f16ff31a3",
+    "6795082a0db3e79256749c1a",
+    "679515a152a365d1167cd760",
+    "6795ec4473bf14921fb368c6",
+    "679553d93eff0c142a7db06d",
+    "67957cf87e0084c5fa75c78a",
+    "679491117e0084c5fa6c9aca"
+  ],
+  "evaluation_result": {
+    "config_name": "radiology",
+    "num_candidates": 10,
+    "average_final_score": 15.333333333333334,
+    "average_soft_scores": [
+      {
+        "criteria_name": "radiology_expertise",
+        "reasoning": null,
+        "average_score": 2.0
+      },
+      {
+        "criteria_name": "board_certification",
+        "reasoning": null,
+        "average_score": 0.3
+      },
+      {
+        "criteria_name": "diagnostic_imaging_expertise",
+        "reasoning": null,
+        "average_score": 2.8
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "has_md_degree",
+        "reasoning": null,
+        "pass_rate": 0.7
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Chirantan Mandal",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/chirantan-mandal-8b1082b7",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No information provided about any board certification in Radiology (ABR, FRCR, or equivalent) or comparable credential.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "Candidate's experience is primarily in Internal Medicine with no explicit mention of interpreting X-ray, CT, MRI, ultrasound, or nuclear medicine studies.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No evidence or mention of expertise in radiology reporting, diagnostic protocols, differential diagnosis related to radiology, or AI applications in medical imaging.",
+            "score": 0.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate has an MD in Internal Medicine from Institute of Post Graduate Medical Education & Research in India, which meets the requirement for an MD degree from a medical school in India.",
+            "passes": true
+          }
+        ],
+        "final_score": 6.666666666666667,
+        "raw_data": {
+          "_id": "679590853eff0c142a7f80bf",
+          "name": "Chirantan Mandal",
+          "linkedinId": "chirantan-mandal-8b1082b7"
+        }
+      },
+      {
+        "candidate_name": "Dr. Ajay Divvela",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/divvelaajay",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No mention of specific radiology board certification like ABR or FRCR; MD is in Biochemistry, not Radiology.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "No explicit experience noted in interpreting X-ray, CT, MRI, ultrasound, or nuclear medicine studies; experience is in Biochemistry and medical research, not diagnostic imaging.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No evidence of expertise in radiology reporting, diagnostic protocols, or AI in medical imaging; interest is expressed in AI in medical sciences generally but not specifically in radiology imaging.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate has MD degree from All India Institute of Medical Sciences, Bhubaneswar in Biochemistry, which is an Indian medical school, so meets the criterion of MD degree from India.",
+            "passes": true
+          }
+        ],
+        "final_score": 13.333333333333334,
+        "raw_data": {
+          "_id": "67968c397e0084c5fa7f7437",
+          "name": "Dr. Ajay Divvela",
+          "linkedinId": "divvelaajay"
+        }
+      },
+      {
+        "candidate_name": "Habiba Saifee",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/habiba-saifee-1531a4137",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No information provided about any board certification in Radiology or equivalent.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "No explicit mention of experience interpreting CT, MRI, X-ray, ultrasound, or nuclear medicine imaging studies. Candidate is a biomedical engineer and medical doctor but lacks clear evidence of diagnostic imaging interpretation experience.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No evidence that candidate has expertise in radiology reporting, diagnostic protocols, differential diagnosis related to radiology, or AI applications in medical imaging. The candidate has biomedical engineering background and medical degree but no clear radiology experience or AI-related projects described.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate holds an MD degree from Dr. Punjabrao Deshmukh Memorial Medical College, Maharashtra, India, which meets the requirement of an MD degree from a medical school in India.",
+            "passes": true
+          }
+        ],
+        "final_score": 6.666666666666667,
+        "raw_data": {
+          "_id": "6796a0668a14699f1610f114",
+          "name": "Habiba Saifee",
+          "linkedinId": "habiba-saifee-1531a4137"
+        }
+      },
+      {
+        "candidate_name": "Ankit Dua",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/ankit-dua-a11b1971",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No information about any board certification in Radiology (such as ABR, FRCR) or equivalent credentials is provided.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "Candidate has experience as a Medical Officer and Doctor but no specific mention of 3+ years interpreting X-ray, CT, MRI, ultrasound, or nuclear medicine studies or related diagnostic imaging work.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No explicit expertise in radiology reporting, diagnostic protocols, differential diagnosis, or AI applications in medical imaging is mentioned; experience focuses largely on consultation and electrocardiography.",
+            "score": 1.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate has an MD degree from Crimean 'S. Georgijevsky' Medical Institute, Simferopol (not in U.S. or India), and is currently pursuing another MD in Community Medicine at Jawaharlal Nehru Medical College, Karnataka, India. Since the first MD is not from U.S. or India and the second is still in progress, does not fully meet the requirement.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67949f3f8a14699f16ff31a3",
+          "name": "Ankit Dua",
+          "linkedinId": "ankit-dua-a11b1971"
+        }
+      },
+      {
+        "candidate_name": "Pragya S.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/pragya-s-95bb8228",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No explicit mention of board certification such as ABR or FRCR in the provided information, despite advanced medical degrees and fellowships.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "Has several years of experience in radiodiagnosis including work as a DNB resident in radiodiagnosis, fellow in cardiovascular imaging, and research roles involving imaging. This indicates more than 3 years interpreting imaging studies including CT and MRI.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "Experience includes radiology reporting, diagnostic protocols, and involvement in technical consulting and research. While AI-specific imaging analysis experience is not directly stated, involvement with WHO and research suggests some exposure to diagnostic workflows and potentially AI projects.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate holds an MD from Teerthanker Mahaveer University, India, which satisfies the MD degree requirement from India.",
+            "passes": true
+          }
+        ],
+        "final_score": 56.666666666666664,
+        "raw_data": {
+          "_id": "6795082a0db3e79256749c1a",
+          "name": "Pragya S.",
+          "linkedinId": "pragya-s-95bb8228"
+        }
+      },
+      {
+        "candidate_name": "Hamlet Mulu",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/hamlet-mulu-652225137",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No mention of any board certification in Radiology or equivalent credentials was found in the candidate's profile.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "The candidate's experience is as a General Practitioner with no specific mention of experience interpreting X-ray, CT, MRI, ultrasound, or nuclear medicine studies over 3+ years.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "There is no evidence that the candidate has expertise in radiology reporting, diagnostic protocols, differential diagnosis, or AI applications in medical imaging based on the provided information.",
+            "score": 0.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate holds an MD degree from a medical college located in Columbia, Maryland, United States, satisfying the requirement for a U.S. MD degree.",
+            "passes": true
+          }
+        ],
+        "final_score": 3.3333333333333335,
+        "raw_data": {
+          "_id": "679515a152a365d1167cd760",
+          "name": "Hamlet Mulu",
+          "linkedinId": "hamlet-mulu-652225137"
+        }
+      },
+      {
+        "candidate_name": "sapna somani",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/sapna-somani-57b51319",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No information provided about any board certification in Radiology such as ABR or FRCR.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "Experience includes working as a radiologist and senior resident after MD in radiology (completed in 2003), implying over 3 years of experience interpreting diagnostic imaging including CT and MRI.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "Candidate has MD in Radiology and has worked as radiologist and senior resident in reputed hospitals, indicating good expertise in radiology reporting and diagnostic protocols. No explicit mention of AI applications, so score reflects above average expertise except for AI involvement.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate completed MD in Radiology from India in 2003, meeting the requirement for MD degree from India.",
+            "passes": true
+          }
+        ],
+        "final_score": 50.0,
+        "raw_data": {
+          "_id": "6795ec4473bf14921fb368c6",
+          "name": "sapna somani",
+          "linkedinId": "sapna-somani-57b51319"
+        }
+      },
+      {
+        "candidate_name": "Ardijan Çobaj",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/ardijan-%C3%A7obaj-md-a6374917b",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No information provided about board certification in Radiology or equivalent credentials.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "Candidate has experience as a general practitioner and internal medicine resident but no specific mention of experience interpreting diagnostic imaging such as CT or MRI scans.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No mention of expertise in radiology reporting, diagnostic protocols, differential diagnosis in radiology, or AI applications in medical imaging in candidate profile.",
+            "score": 0.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate holds Doctor of Medicine (MD) degree from University of Medicine, Tirana (Albania), not from U.S. or India.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679553d93eff0c142a7db06d",
+          "name": "Ardijan Çobaj",
+          "linkedinId": "ardijan-%C3%A7obaj-md-a6374917b"
+        }
+      },
+      {
+        "candidate_name": "Aftab Ahmad",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/aftab-ahmad-19615518",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No mention of board certification in Radiology or equivalent credentials in the candidate's profile.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "Candidate has experience as Junior Resident and Senior Resident roles in medical settings but no explicit mention of 3+ years interpreting CT, MRI, or other imaging studies.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No explicit mention of expertise in radiology reporting or diagnostic protocols; no evidence of experience with AI applications in medical imaging despite working on a CDC-funded project and research roles.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate holds an MD degree in Community Medicine from All India Institute of Medical Sciences in India, thus meeting the requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 16.666666666666664,
+        "raw_data": {
+          "_id": "67957cf87e0084c5fa75c78a",
+          "name": "Aftab Ahmad",
+          "linkedinId": "aftab-ahmad-19615518"
+        }
+      },
+      {
+        "candidate_name": "Tsnate Eskinder Taye",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/tsnate-eskinder-taye-06700413a",
+        "soft_scores": [
+          {
+            "criteria_name": "board_certification",
+            "reasoning": "No evidence of board certification in Radiology or equivalent credentials is provided.",
+            "score": 0.0
+          },
+          {
+            "criteria_name": "diagnostic_imaging_expertise",
+            "reasoning": "No indication of 3+ years experience interpreting X-ray, CT, MRI, ultrasound, or nuclear medicine studies; experience described is mostly clinical, general medicine and primary care related.",
+            "score": 1.0
+          },
+          {
+            "criteria_name": "radiology_expertise",
+            "reasoning": "No specific mention of expertise in radiology reporting, diagnostic protocols, differential diagnosis in radiology, or AI applications in medical imaging.",
+            "score": 0.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "has_md_degree",
+            "reasoning": "Candidate has an MD degree from Myungsung Medical College, which is not located in the U.S. or India.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679491117e0084c5fa6c9aca",
+          "name": "Tsnate Eskinder Taye",
+          "linkedinId": "tsnate-eskinder-taye-06700413a"
+        }
+      }
+    ]
+  }
+}

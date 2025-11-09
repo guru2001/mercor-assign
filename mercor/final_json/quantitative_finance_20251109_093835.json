@@ -1,0 +1,442 @@
+{
+  "config_path": "quantitative_finance.yml",
+  "timestamp": "2025-11-09T09:38:35.605198",
+  "object_ids": [
+    "6796f2ce73bf14921fbcd141",
+    "679531703eff0c142a7caa17",
+    "67949aff52a365d116786fbf",
+    "6795db938a14699f160a32b8",
+    "679520283e76d5b58725a1a9",
+    "67964830a1a09a48feb6da12",
+    "6795c42e52a365d1168396c1",
+    "6796235a0db3e792567f3d88",
+    "679494523e76d5b58720c544",
+    "67957f128d90554e606bbab3"
+  ],
+  "evaluation_result": {
+    "config_name": "quantitative_finance",
+    "num_candidates": 10,
+    "average_final_score": 0.0,
+    "average_soft_scores": [
+      {
+        "criteria_name": "python_quantitative_proficiency",
+        "reasoning": null,
+        "average_score": 5.9
+      },
+      {
+        "criteria_name": "high_stakes_environment",
+        "reasoning": null,
+        "average_score": 8.1
+      },
+      {
+        "criteria_name": "financial_modeling_experience",
+        "reasoning": null,
+        "average_score": 8.8
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "m7_mba",
+        "reasoning": null,
+        "pass_rate": 0.0
+      },
+      {
+        "criteria_name": "three_plus_years_quant_finance",
+        "reasoning": null,
+        "pass_rate": 1.0
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Jason Wang",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jason-wang-4401b731",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Candidate has strong experience in quantitative portfolio construction, factor investing, and strategic asset allocation, which indicates solid application of financial modeling techniques especially in portfolio optimization and quantitative investing.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "The candidate summary does not explicitly mention Python proficiency or experience with financial libraries like QuantLib, so the level of Python expertise cannot be confidently assessed.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Candidate’s roles include working at global investment management firms such as Seven Investment Management LLP, China Merchants Bank, and Bank of China, demonstrating experience in high-stakes financial environments applying quantitative methods professionally.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "Candidate has a PhD and Master’s degree from UK universities and a Bachelor's from the UK; there is no MBA from an M7 U.S. school indicated.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Candidate has multiple roles in quantitative research and investment management at recognized financial institutions and investment firms, indicating likely more than three years of experience in quantitative finance including risk and portfolio modeling.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796f2ce73bf14921fbcd141",
+          "name": "Jason Wang",
+          "linkedinId": "jason-wang-4401b731"
+        }
+      },
+      {
+        "candidate_name": "Sanjay Chawla",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/sanjaychawla1",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Extensive experience with financial modeling including derivatives pricing, portfolio optimization, Monte Carlo simulations, valuation models, and leadership in modeling teams at major financial institutions like Credit Suisse, Freddie Mac, and NatWest Markets.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "Proficient in Python and uses it for ML projects and model training; however, no explicit mention of specialized financial Python libraries. Still, strong overall Python quantitative skills.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Worked in high-pressure roles at global investment firms and regulatory bodies on front office and model risk management, demonstrating ability to deliver quantitative insights under high-stakes conditions.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "Candidate holds advanced STEM degrees (BTech, PhD) but no MBA mentioned, hence no indication of having a M7 MBA.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Over a decade of quantitative finance experience, including significant roles in derivatives trading, model validation, and quantitative strategy at global firms, clearly exceeding 3+ years.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679531703eff0c142a7caa17",
+          "name": "Sanjay Chawla",
+          "linkedinId": "sanjaychawla1"
+        }
+      },
+      {
+        "candidate_name": "Andreas Hölzer",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/andreas-hoelzer",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "The candidate has extensive experience in financial modeling including pricing, trading, risk management, portfolio valuation, and valuation of derivatives. Expertise includes structured and option-based products and stochastic financial models, which is directly relevant to portfolio optimization and derivatives pricing.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "The candidate's technical skills include MATLAB, VBA, SQL, and DAX but there is no explicit mention of Python proficiency or use of Python financial libraries such as QuantLib. Thus, Python-specific proficiency is not evidenced.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "The candidate has worked at Siemens Energy and previously at E.ON, both large multinational firms; however, these are energy and utility companies rather than global investment firms. Their roles involve risk modeling and trading-related risk management but not explicitly algorithmic trading or investment firm environments. Hence, evidence of working in a high-stakes global investment firm environment is limited or unclear.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "The candidate holds an MBA from the Technical University of Munich, which is a reputable program but not part of the M7 US business schools (Harvard, Stanford, Wharton, Chicago Booth, Kellogg, Columbia, MIT Sloan).",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "The candidate has over 7 years of experience in quantitative finance roles covering modeling, pricing, trading, risk analysis, and development of mathematical models, exceeding the 3+ years requirement in quantitative finance.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67949aff52a365d116786fbf",
+          "name": "Andreas Hölzer",
+          "linkedinId": "andreas-hoelzer"
+        }
+      },
+      {
+        "candidate_name": "Sam James Henkel",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/sam-james-henkel-360007124",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Extensive experience in model development, stress testing, asset management model oversight, and quantitative analysis at major financial firms demonstrates strong applied financial modeling skills, including portfolio and asset management contexts.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "No explicit mention of Python proficiency or specific financial libraries like QuantLib in the candidate's summary or experience. Quantitative skills are evident but programming language specifics are not provided.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Experience at global financial institutions like Citi, UBS, Credit Suisse, and State Street in senior quantitative roles involving model oversight and stress testing clearly indicates capability in high-stakes quantitative finance environments.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "Candidate holds a Doctorate from University of Melbourne, no MBA or M7 MBA indicated.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Multiple senior quant roles spanning several years at major global investment firms demonstrate well over 3 years’ experience in quantitative finance including risk modeling and model development.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795db938a14699f160a32b8",
+          "name": "Sam James Henkel",
+          "linkedinId": "sam-james-henkel-360007124"
+        }
+      },
+      {
+        "candidate_name": "Frank Jin",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/frank-jin",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Candidate has extensive experience in quantitative modeling, portfolio risk, fixed income analytics, securitized products, portfolio risk management, and has led teams working on portfolio and risk management systems. This indicates strong experience in financial modeling including portfolio optimization and derivatives pricing.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "The summary does not explicitly mention Python skills or specific exposure to financial libraries like QuantLib, though technical skills and data science are referenced. Without explicit mention, score is moderate.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Candidate has held senior roles at global investment firms such as UBS, RBC Capital Markets, Lehman Brothers, and BNY Mellon, demonstrating experience in high-stakes, production quantitative finance environments.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "No information provided regarding MBA credentials or university attended. Thus, cannot confirm MBA from a Prestigious U.S. university (M7).",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Candidate held multiple senior quantitative finance roles at global investment firms and has extensive experience in quantitative finance spanning many years.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679520283e76d5b58725a1a9",
+          "name": "Frank Jin",
+          "linkedinId": "frank-jin"
+        }
+      },
+      {
+        "candidate_name": "Xiaorong Zou",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/xiaorong-zou-531476108",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "The candidate has extensive experience in asset pricing models, risk management, and managing validation groups for market risk models, which include complex financial products and portfolio analyses. This demonstrates strong financial modeling applied to real-world problems like portfolio optimization and derivatives pricing.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "The candidate is proficient in Python and Matlab, with working experience in C++. Proficiency in Python for quantitative analysis is clearly stated, though specific mention of financial libraries like QuantLib is absent.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "The candidate has worked in senior quantitative roles at major global investment banks (Bank of America, JPMorgan Chase & Co.), managing market risk models used for regulatory capital calculation, showing applied quantitative methods in high-stakes, production settings.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "The candidate has a Doctorate from University of Southern California and a Master's from University of Waterloo, but does not have an MBA, particularly not from a M7 school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "The candidate has multiple senior quant roles at global investment firms, including VP and director positions focusing on risk modeling and quantitative research, indicating well over three years of relevant experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67964830a1a09a48feb6da12",
+          "name": "Xiaorong Zou",
+          "linkedinId": "xiaorong-zou-531476108"
+        }
+      },
+      {
+        "candidate_name": "Daniel Klein",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/danielkleinphd",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Extensive experience applying financial modeling techniques to real-world problems, including portfolio optimization, derivatives pricing, and risk modeling across multiple global investment firms and research institutions.",
+            "score": 10.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "Proficient in Python, demonstrated by setting up cloud-based Python production codebases for derivatives pricing and applying machine learning techniques such as Random Forest and Gradient Boosting within financial contexts.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Worked in high-stakes environments at major global firms like UBS, Deutsche Bank, Schroders and LGIM, contributing to production environments, risk management systems, and board-level communication.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "Candidate holds a PhD in Finance but there is no mention of an MBA or specifically an M7 MBA degree. Therefore, fails the requirement.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Candidate has over 15 years of experience in quantitative finance across various firms and roles including risk modeling and algorithmic trading-related research.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795c42e52a365d1168396c1",
+          "name": "Daniel Klein",
+          "linkedinId": "danielkleinphd"
+        }
+      },
+      {
+        "candidate_name": "Luca Spadafora",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/lucaspadafora",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "The candidate has extensive experience in financial modeling including derivatives pricing and portfolio optimization topics through roles at UBS and other financial institutions, as well as academic teaching in relevant subjects.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "The candidate demonstrates solid Python coding skills and experience applying it in quantitative modeling and model risk management contexts, including ML applications.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "The candidate has worked at UBS, a leading global investment firm, in high-responsibility roles involving algorithmic trading and model validation, confirming experience in high-stakes environments.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "The candidate holds a Doctorate in Physics from an Italian university and no MBA from a Prestigious U.S. university is mentioned; therefore, this criterion is not met.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "The candidate has over 17 years of quantitative finance experience including roles explicitly in risk modeling and algorithmic trading at UBS and other financial institutions, surpassing the 3-year minimum.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796235a0db3e792567f3d88",
+          "name": "Luca Spadafora",
+          "linkedinId": "lucaspadafora"
+        }
+      },
+      {
+        "candidate_name": "Qingshan Meng",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/qsmeng",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Candidate has extensive knowledge in quantitative finance, derivatives pricing, interest rate derivatives, financial modeling, and experience with capital markets and financial risk management, including portfolio optimization and derivatives pricing aspects.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "Candidate lists Python among data analysis tools used along with R and SQL, indicating proficiency for quantitative tasks, though specific mention of advanced financial libraries like QuantLib is absent.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Candidate has experience at major global investment firms such as HSBC and Bank of America Merrill Lynch in model risk and credit model review roles, suggesting exposure to high-stakes environments applying quantitative methods.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "The candidate's MBA is from Goldey-Beacom College, which is not an M7 MBA school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Candidate has roles at multiple financial institutions in quantitative finance and model risk management cumulatively exceeding three years.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679494523e76d5b58720c544",
+          "name": "Qingshan Meng",
+          "linkedinId": "qsmeng"
+        }
+      },
+      {
+        "candidate_name": "Paul MacManus",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/paulmacmanus",
+        "soft_scores": [
+          {
+            "criteria_name": "financial_modeling_experience",
+            "reasoning": "Extensive experience in financial engineering, quantitative modeling including derivatives pricing, risk modeling, portfolio management, and model risk management across various roles and companies indicates strong financial modeling experience relevant to portfolio optimization and derivatives pricing.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "python_quantitative_proficiency",
+            "reasoning": "Proficient in Python, R, Matlab, Java, and SQL with mention of advanced modeling and machine learning in Python; however, no explicit mention of experience with financial libraries like QuantLib, though skills imply strong quantitative programming ability.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "high_stakes_environment",
+            "reasoning": "Has worked in leadership and senior quantitative roles at global financial firms, including Santander Bank US operations and Charles River Development, indicating experience in high-stakes, production environments applying quantitative methods.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "m7_mba",
+            "reasoning": "No indication of possessing an MBA from a M7 (top US) business school; has a PhD in mathematics but no MBA mentioned.",
+            "passes": false
+          },
+          {
+            "criteria_name": "three_plus_years_quant_finance",
+            "reasoning": "Has extensive experience in quantitative finance roles across various firms for many years, clearly exceeding 3 years with relevant focus on risk modeling, derivatives pricing, and financial engineering.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67957f128d90554e606bbab3",
+          "name": "Paul MacManus",
+          "linkedinId": "paulmacmanus"
+        }
+      }
+    ]
+  }
+}

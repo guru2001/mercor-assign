@@ -1,0 +1,442 @@
+{
+  "config_path": "junior_corporate_lawyer.yml",
+  "timestamp": "2025-11-09T09:38:09.834697",
+  "object_ids": [
+    "679647983eff0c142a8659de",
+    "6795c94973bf14921fb21520",
+    "67971c8e8a14699f1615590d",
+    "67962a4a8d90554e6071cd6f",
+    "6795723a8d90554e606b411e",
+    "6796f9eaf9f986ea7fc8179e",
+    "679637213eff0c142a85c7d9",
+    "679527b78d90554e6068899a",
+    "6796fe16f9f986ea7fc83d57",
+    "679535ea73bf14921fabce36"
+  ],
+  "evaluation_result": {
+    "config_name": "junior_corporate_lawyer",
+    "num_candidates": 10,
+    "average_final_score": 59.666666666666664,
+    "average_soft_scores": [
+      {
+        "criteria_name": "international_law_familiarity",
+        "reasoning": null,
+        "average_score": 9.3
+      },
+      {
+        "criteria_name": "contract_negotiation_skills",
+        "reasoning": null,
+        "average_score": 8.6
+      },
+      {
+        "criteria_name": "ma_transaction_experience",
+        "reasoning": null,
+        "average_score": 7.9
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "reputed_law_school",
+        "reasoning": null,
+        "pass_rate": 0.9
+      },
+      {
+        "criteria_name": "appropriate_experience_level",
+        "reasoning": null,
+        "pass_rate": 0.8
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Nicolas Norlin",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/nicolas-norlin-b198471a",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has substantial experience in M&A transactions, including acting as project leader in large/high profile M&A transactions and handling mid-sized and small transactions. This indicates strong experience supporting M&A deals.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate has significant negotiation experience, including negotiating commercial agreements, T&Cs, and various contracts across multiple roles and industries, demonstrating strong contract negotiation skills.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Extensive experience advising multinational companies and working with international regulatory compliance, cross-border operations, and international arbitration, showing excellent familiarity with international law.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has over 15 years of experience, including roles as General Counsel, Head of Legal, and experience at top-tier law firms and multinational companies, surpassing the minimum experience requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate's educational background is not specified in the information provided, so it cannot be confirmed that he graduated from a reputed law school in the USA, Europe, or Canada.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679647983eff0c142a8659de",
+          "name": "Nicolas Norlin",
+          "linkedinId": "nicolas-norlin-b198471a"
+        }
+      },
+      {
+        "candidate_name": "Olia Skripova Pacces",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/olia-skripova-pacces-2113158",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has extensive experience as Senior Legal & Compliance Counsel overseeing legal support for inorganic growth projects such as M&As and joint ventures, indicating strong M&A transaction experience including due diligence and legal documentation.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Candidate has demonstrated expertise in drafting and advising on a variety of contracts including agency, joint ventures, loan, NDA, R&D, and IP-related agreements, as well as commercial contracts in multiple industries.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate has extensive international legal experience including cross-border contract review, export regulation compliance, global privacy law compliance (GDPR, PIPL, LGPD), and advising multinational corporations, demonstrating strong familiarity with international business law and regulatory requirements.",
+            "score": 10.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has over a decade of in-house counsel experience for multinational corporations and significant legal roles supporting corporate governance and compliance but not specifically 2-4 years at a leading law firm; the closest is an associate role in a professional law partnership but exact duration is unclear and does not specify a leading top-tier firm.",
+            "passes": false
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate holds a doctorate awarded jointly by Erasmus Universiteit Rotterdam and Università di Bologna, both highly reputed European institutions.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795c94973bf14921fb21520",
+          "name": "Olia Skripova Pacces",
+          "linkedinId": "olia-skripova-pacces-2113158"
+        }
+      },
+      {
+        "candidate_name": "Niels J. Dabelow",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/niels-j-dabelow-7699873",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "No explicit mention of experience supporting M&A transactions, due diligence or related legal documentation. Experience primarily in Corporate Counsel roles within industry rather than at a law firm, and focus areas are IT, IP, data privacy, outsourcing, and compliance rather than M&A.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Demonstrated experience in contract law and negotiation within corporate counsel roles at multiple companies suggesting solid practical experience drafting and negotiating contracts.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Strong background in international regulatory compliance, with a Ph.D. focused on Comparative Analysis in International Sales Law, and experience working in Germany and the US. Also involved in compliance management systems related to supply chain due diligence with international aspects.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Has extensive experience as Corporate Counsel and in-house legal roles at major global organizations like Merck and ThyssenKrupp. While no clear evidence of working at a leading law firm, the in-house roles at top-tier multinational corporations and duration of experience likely exceed 2 years.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Graduated with a doctorate from Johannes Gutenberg-Universität Mainz, a well-known European university, and completed 2. Staatsexamen in Rheinland-Pfalz, Germany. This meets the requirement of graduation from a reputed law school in Europe.",
+            "passes": true
+          }
+        ],
+        "final_score": 56.666666666666664,
+        "raw_data": {
+          "_id": "67971c8e8a14699f1615590d",
+          "name": "Niels J. Dabelow",
+          "linkedinId": "niels-j-dabelow-7699873"
+        }
+      },
+      {
+        "candidate_name": "Ani Savelyev",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/ani-savelyev",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has managed full-cycle cross-border M&A transactions for multinational companies, indicating extensive experience in M&A support including due diligence and legal documentation.",
+            "score": 10.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Candidate has led negotiations and reviewed multiple cross-border contracts, including shareholders agreements, commercial and financing contracts, and NDAs, demonstrating extensive contract drafting and negotiation expertise.",
+            "score": 10.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate has over 10 years of international legal experience in multiple jurisdictions (EU, Swiss, UK, Asian markets), has advised on international regulatory and compliance matters, and led international arbitration proceedings, indicating excellent familiarity with international business law and regulatory requirements.",
+            "score": 10.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has over 10 years of international legal experience including time at international law firms and multinational companies, well exceeding the 2-4 years requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate holds Master’s degree from University of Geneva (reputed European institution), and LL.M. degrees from New York University (highly ranked US law school) and National University of Singapore (top Asian law school), satisfying the requirement of graduating from reputed law schools in USA or Europe.",
+            "passes": true
+          }
+        ],
+        "final_score": 100.0,
+        "raw_data": {
+          "_id": "67962a4a8d90554e6071cd6f",
+          "name": "Ani Savelyev",
+          "linkedinId": "ani-savelyev"
+        }
+      },
+      {
+        "candidate_name": "Dr. Sascha Krahe",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/dr-sascha-krahe-33250255",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has over 20 years of diverse international legal experience including corporate legal affairs. The summary mentions working with joint ventures and mergers, indicating experience with M&A support, though no explicit focus on M&A transactions in top-tier law firms is stated.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate’s roles such as General Counsel and involvement with commercial legal affairs imply extensive experience drafting and negotiating contracts in multinational environments.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "The candidate demonstrates strong international regulatory compliance experience across multiple jurisdictions including Europe, China, Middle East, and Africa. This shows excellent familiarity with international business law and regulatory matters.",
+            "score": 10.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "The candidate has over 20 years of global legal experience, far exceeding the required 2-4 years. While specific experience at a 'top-tier international law firm' as a corporate lawyer is not explicitly mentioned, the candidate’s background includes law firm and in-house senior roles in well-known companies suggesting this criterion is met.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate graduated from the University of Kiel and University of Cologne, both well-regarded European law schools. Additionally, he holds a Doctor of Law degree from University of California, Berkeley, a top US law school. Hence, he meets the law school reputation requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 86.66666666666667,
+        "raw_data": {
+          "_id": "6795723a8d90554e606b411e",
+          "name": "Dr. Sascha Krahe",
+          "linkedinId": "dr-sascha-krahe-33250255"
+        }
+      },
+      {
+        "candidate_name": "Juliane Thon",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/julianethon",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has direct experience with M&A support, including negotiation of transaction documents at Beiersdorf, and corporate law leadership roles indicating involvement in such transactions.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Extensive experience negotiating contracts and managing complex transactions at Mayer Brown and in-house roles, demonstrating strong contract negotiation skills.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "The candidate has worked with international subsidiaries, handled cross-border legal matters, and has intercultural competence, indicating good familiarity with international regulatory and business law.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has multiple years working as a Senior Associate at Mayer Brown (a top-tier international firm), and as Head of Corporate Law in a major global company, meeting the 2-4 year threshold at a leading firm or global organization.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate graduated from Universität zu Köln, a leading European law school, fulfilling the requirement of a reputed law school in Europe.",
+            "passes": true
+          }
+        ],
+        "final_score": 80.00000000000001,
+        "raw_data": {
+          "_id": "6796f9eaf9f986ea7fc8179e",
+          "name": "Juliane Thon",
+          "linkedinId": "julianethon"
+        }
+      },
+      {
+        "candidate_name": "Cristina D.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/cristinadedona",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has extensive experience leading M&A deal transactions amounting to $33 billion and involvement in over 30 corporate transactions. This far exceeds the expectation of supporting M&A transactions with due diligence and legal documentation.",
+            "score": 10.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate demonstrates strong negotiation skills across international legal matters, with experience in mergers and acquisitions and complex regulatory compliance. However, there is no explicit mention of drafting or negotiating contracts, but given the senior legal roles held, it is highly likely these skills are present.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate has deep knowledge of international law and regulations, work experience across multiple jurisdictions including EU, US, Asia, and involvement with European institutions and global compliance programs. This shows excellent familiarity with international business law and regulatory advisories.",
+            "score": 10.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has over 24 years of legal experience at top-tier organizations, holding senior in-house and advisory roles internationally. Although not specifically from 2-4 years as a corporate lawyer, the candidate's extensive experience exceeds this range and is in major global organizations.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate holds a Doctorate from Universität Trier and a Postgraduate Degree from King's College London, both well-regarded European institutions, meeting the law school reputation criterion for Europe.",
+            "passes": true
+          }
+        ],
+        "final_score": 93.33333333333333,
+        "raw_data": {
+          "_id": "679637213eff0c142a85c7d9",
+          "name": "Cristina D.",
+          "linkedinId": "cristinadedona"
+        }
+      },
+      {
+        "candidate_name": "Lydia Montalbano",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/lydiamontalbano",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has significant experience in M&A, including post-merger compliance integration and involvement in commercial matters related to procurement and supply chain in multinational organizations. Though exact years specifically in M&A support are not clear, the experience is extensive and relevant.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Extensive experience in overseeing commercial agreements, legal negotiations, and contract review across multiple jurisdictions and industries, demonstrating strong contract drafting and negotiation skills.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "The candidate has robust familiarity with international law, including international regulatory compliance, cross-border contract negotiation, privacy law, and multi-jurisdictional legal frameworks and has worked with multinational teams extensively.",
+            "score": 10.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "The candidate has 13+ years of post-qualification experience working as a corporate lawyer and compliance manager at multinational organizations, including at a top-tier international law firm (Clifford Chance).",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate graduated from the Catholic University of Milan and UCL Belgium, both respected European institutions, and also holds advanced degrees from University of Madrid and a United Nations LL.M., demonstrating strong academic credentials.",
+            "passes": true
+          }
+        ],
+        "final_score": 90.0,
+        "raw_data": {
+          "_id": "679527b78d90554e6068899a",
+          "name": "Lydia Montalbano",
+          "linkedinId": "lydiamontalbano"
+        }
+      },
+      {
+        "candidate_name": "Svetlana L.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/svetlana-l-1aba42102",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has experience drafting legal documents and contracts in the area of corporate law and mergers, performing due diligence procedures, and coordinating multi-jurisdictional planning which is relevant to M&A support.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate has drafted legal opinions, articles of association, contracts, and participated in negotiations, showing clear experience in negotiating and drafting legal contracts.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "The candidate has substantial experience in international jurisdictions (Seychelles, BVI, Belize), company formation, administration, compliance with international laws and treaties, and regulatory liaison demonstrating strong familiarity with international business law.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "The candidate has demonstrated experience as a corporate lawyer in international law firms and service providers with at least two years relevant experience, but the law firms are not clearly top-tier firms in the USA, Europe, or Canada. The degree from Lund University (Europe) with related legal experience supports some relevance, but no explicit mention of leading law firms or major global organizations in those regions. Location and firm reputation are unclear.",
+            "passes": false
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate graduated from Lund University in Sweden for their Master's degree, which is a reputed law school in Europe, meeting the requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796fe16f9f986ea7fc83d57",
+          "name": "Svetlana L.",
+          "linkedinId": "svetlana-l-1aba42102"
+        }
+      },
+      {
+        "candidate_name": "Marco Licata",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/marcolicata",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has high-level experience with M&A deals as stated in the summary, indicating strong support for Corporate M&A transactions including due diligence and legal documentation.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Vast experience in contract negotiation and management of international litigation is indicated; also leads contract management in complex projects showing excellent drafting and negotiating expertise.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Demonstrates strong international experience, working in multiple countries and leading legal teams across multiple jurisdictions with noted compliance leadership, showing familiarity with international business law and regulatory requirements.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has extensive corporate legal experience well beyond 2-4 years, including multiple senior roles in multinational corporations and leading legal departments.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate holds a JD from Università Degli Studi Di Milano, a recognized European law school, and additional degrees from reputable US institutions, meeting the requirement of graduation from a reputed law school in USA, Europe or Canada.",
+            "passes": true
+          }
+        ],
+        "final_score": 90.0,
+        "raw_data": {
+          "_id": "679535ea73bf14921fabce36",
+          "name": "Marco Licata",
+          "linkedinId": "marcolicata"
+        }
+      }
+    ]
+  }
+}

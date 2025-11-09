@@ -1,0 +1,442 @@
+{
+  "config_path": "anthropology.yml",
+  "timestamp": "2025-11-09T09:37:36.315134",
+  "object_ids": [
+    "6794b87c7e0084c5fa6e8581",
+    "67954b668a14699f1605226d",
+    "6796220c8d90554e60718a6f",
+    "6796d1db3eff0c142a8b599c",
+    "6796c47152a365d1168ca4a4",
+    "67970ed27e0084c5fa84a548",
+    "679592a98a14699f16079f87",
+    "6795575f8a14699f16058367",
+    "6796a1428d90554e60763887",
+    "6795fdc873bf14921fb41efb"
+  ],
+  "evaluation_result": {
+    "config_name": "anthropology",
+    "num_candidates": 10,
+    "average_final_score": 4.000000000000001,
+    "average_soft_scores": [
+      {
+        "criteria_name": "academic_output_quality",
+        "reasoning": null,
+        "average_score": 6.1
+      },
+      {
+        "criteria_name": "ethnographic_methods_expertise",
+        "reasoning": null,
+        "average_score": 5.3
+      },
+      {
+        "criteria_name": "applied_anthropology_experience",
+        "reasoning": null,
+        "average_score": 6.5
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "phd_in_relevant_field",
+        "reasoning": null,
+        "pass_rate": 1.0
+      },
+      {
+        "criteria_name": "recent_phd_program",
+        "reasoning": null,
+        "pass_rate": 0.1
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Kiat-Jin Lee",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/kiat-jin-lee-6103575",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate's summary does not explicitly mention ethnographic methods or significant fieldwork/case study research involving cultural, social, or economic systems, although they are engaged in sociology and migration topics. Without explicit mention, a moderate score is appropriate.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate has published in reputable journals and edited volumes, holds editorial roles, and is completing a book manuscript, demonstrating solid and strong academic output in sociological topics related to migration and culture.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate focuses on sociology of education, social stratification, political economy, race and ethnicity, urban sociology, transnational migration, and has practical engagements through fellowships and editorial work, showing applied theoretical work relevant to migration and labor, though more from sociological than anthropological stance.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate holds a PhD in Sociology from The New School for Social Research, a distinguished program, which is relevant to anthropology and sociology criteria.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The candidate received their PhD degree in 2007, which is not within the last 3 years and therefore does not meet the recent PhD program criterion.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6794b87c7e0084c5fa6e8581",
+          "name": "Kiat-Jin Lee",
+          "linkedinId": "kiat-jin-lee-6103575"
+        }
+      },
+      {
+        "candidate_name": "Flavien Ganter",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/flavien-ganter-4624513a",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate is a PhD student in Sociology with research assistant experience but no explicit mention of ethnographic methods or substantial fieldwork in the summary provided.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate has teaching, research assistant experience, and editorial board membership, indicating some academic involvement, but no explicit mention of publications or conference presentations on anthropology or sociology topics related to migration or cultural identity.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "No explicit mention of applying anthropological theory to real-world issues such as labor migration or cultural identity; focus is on sociology with some research assistance to noted sociologists.",
+            "score": 3.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate is a PhD student in Sociology at Columbia University, a distinguished program in the relevant field.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "No explicit start date of the PhD program is provided, but teaching assistant positions date back to Spring 2021, indicating the program likely started more than 3 years ago from 2025, thus not meeting the 'started within last 3 years' requirement.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67954b668a14699f1605226d",
+          "name": "Flavien Ganter",
+          "linkedinId": "flavien-ganter-4624513a"
+        }
+      },
+      {
+        "candidate_name": "Melissa M. Valle",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/melissa-m-valle-phd-5794527",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate's research interests include race & ethnicity, stratification, spatial and urban sociology, social movements, and sexual labor, which often involve ethnographic methods. However, there is no explicit mention of ethnographic fieldwork or case studies. Given the academic profile, some ethnographic expertise can be inferred but not strongly evidenced.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate has a strong academic background with a PhD from Columbia University in Sociology and roles such as Princeton Mellon Fellow and assistant professor in sociology/anthropology departments, indicating strong academic output. While specific publications or conference presentations are not detailed, the professional history supports a high-level scholarly output.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate's experience includes work in public policy (Director of Public Policy at Abyssinian Development Corporation) and interdisciplinary roles bridging sociology, anthropology, Africana studies, and urban studies. This shows applied anthropology in real-world contexts, especially related to social issues and public policy, demonstrating practical relevance.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate has a completed PhD in Sociology from Columbia University, a distinguished program relevant to anthropology and sociology.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "There is no indication that the PhD was started within the past 3 years; the candidate currently holds an assistant professor position and completed postdoctoral associate roles, which implies the PhD was completed several years ago.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796220c8d90554e60718a6f",
+          "name": "Melissa M. Valle",
+          "linkedinId": "melissa-m-valle-phd-5794527"
+        }
+      },
+      {
+        "candidate_name": "Blessing Uzairue",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/blessing-uzairue",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate's research focus is on sociology and social policy, dealing with social protection, poverty policy, and health disparities. However, there is no explicit mention of ethnographic methods, fieldwork or case studies involving cultural, social, or economic systems, particularly related to labor migration or cultural identity.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate has early career grants awarded for research and is a doctoral researcher, but there is no explicit mention of published papers, working papers, or conference presentations specifically on anthropological or sociological topics in the information provided.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate applies sociological and social policy research to real-world health and social policy issues, including One-Health policy in WHO African countries, which shows interdisciplinary application and practical relevance. However, the focus is not directly anthropological or specifically related to labor migration or cultural identity.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate holds a Doctorate from Bangor University in Sociology and Social Policy, which is a relevant field.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "Candidate's exact PhD start date is not specified. Given the current year is 2025 and no clear evidence that the PhD program started within the last 3 years, this cannot be confirmed.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796d1db3eff0c142a8b599c",
+          "name": "Blessing Uzairue",
+          "linkedinId": "blessing-uzairue"
+        }
+      },
+      {
+        "candidate_name": "Shane Appiah",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/shane-appiah",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate uses qualitative research methods but there is no explicit mention of ethnographic methods or substantial fieldwork involving cultural, social, or economic systems. The focus is on urban sociology and race with qualitative methods, so some related experience exists but no clear ethnographic expertise.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "There is no mention of published papers, working papers, or conference presentations in the candidate's summary or experience. The candidate is a first year PhD student (2024), so likely has limited academic output so far.",
+            "score": 2.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate applies sociological theory to real-world issues such as racial and occupational statuses, labor, urban transformations, and political power, relevant to labor and social theory, though not explicitly framed as anthropological theory or migration focus. There is a practical relevance to contemporary urban issues and labor.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate is a sociology PhD student at Northwestern University, which is a distinguished program. Sociology is relevant to anthropology and labor migration topics.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The candidate is a first year PhD student starting likely in 2024, which is within the last 3 years.",
+            "passes": true
+          }
+        ],
+        "final_score": 40.00000000000001,
+        "raw_data": {
+          "_id": "6796c47152a365d1168ca4a4",
+          "name": "Shane Appiah",
+          "linkedinId": "shane-appiah"
+        }
+      },
+      {
+        "candidate_name": "Laura Hornig",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/laura-hornig",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate has conducted extensive fieldwork in mainland Southeast Asia, specifically Myanmar, focusing on complex social and cultural dynamics including migration and labor contexts, demonstrating strong ethnographic expertise.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate completed a PhD at the Max Planck Institute with research outputs implied but no explicit mention of publications or conference presentations; the high-level research environment suggests good academic output.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Candidate applies anthropological theory to practical contexts like labor migration, economic processes, and policy evaluation, showing clear interdisciplinary and applied experience.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate holds a completed PhD in Social Anthropology from the Max Planck Institute for Social Anthropology, a distinguished research institution.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "Candidate completed the PhD about a decade ago, so the program did not start within the last three years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67970ed27e0084c5fa84a548",
+          "name": "Laura Hornig",
+          "linkedinId": "laura-hornig"
+        }
+      },
+      {
+        "candidate_name": "Emanuelle Levinson",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/emanuelle-levinson",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate has research roles focused on refugees, asylum seekers, and social inequalities, indicating practical involvement with cultural and social issues. However, no explicit mention of ethnographic methods or detailed fieldwork.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate holds a PhD from Humboldt University and master's degrees and has several research positions and an academic appointment, indicating solid academic output. However, no direct mention of published papers or conference presentations is provided.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Candidate applies sociological expertise in practical roles at the U.S. Department of State working with migration and social inequalities, consistent with applying theory in an interdisciplinary and real-world context.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate has a completed PhD in Sociology from Humboldt University of Berlin, a distinguished international institution, which is highly relevant.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "No specific start date for the PhD is given, but given the candidate's multiple years of postdoctoral employment and the professional summary indicating 3+ years of work experience, it's unlikely the PhD started within the last 3 years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679592a98a14699f16079f87",
+          "name": "Emanuelle Levinson",
+          "linkedinId": "emanuelle-levinson"
+        }
+      },
+      {
+        "candidate_name": "Lana Kerker Oliver Ph.D.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/lana-kerker-oliver-ph-d-07504930",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "Candidate's experience centers on behavioral and ecological primate research with extensive fieldwork in Madagascar. There is no direct indication of ethnographic methods involving human cultural, social, or economic systems or extensive case studies related to cultural anthropology or labor migration.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "Candidate has published in notable encyclopedias relevant to primatology and biological anthropology, has presented research to diverse audiences, and completed a funded doctoral dissertation. Academic contributions appear solid but mostly within biological and primatological anthropology rather than broader sociocultural topics.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "Candidate has experience applying anthropological data analysis and management in natural gas industry projects and conservation research involving lemur species, but no specific mention of applying anthropological theory to labor migration, cultural identity, or related interdisciplinary social themes.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "Candidate holds a Ph.D. in Physical and Biological Anthropology from Washington University in St. Louis, a distinguished program in anthropology.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "Candidate's Ph.D. candidacy and research are described in the past tense, indicating completion before the current year 2025. There is no evidence that the Ph.D. program started within the last 3 years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795575f8a14699f16058367",
+          "name": "Lana Kerker Oliver Ph.D.",
+          "linkedinId": "lana-kerker-oliver-ph-d-07504930"
+        }
+      },
+      {
+        "candidate_name": "Gabriel Nelson",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/gabriel-nelson-14336326",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate has significant experience with qualitative data analysis extracted from interviews and online surveys, indicating knowledge of ethnographic methods. However, there is no explicit mention of intensive fieldwork or ethnographic case studies, so the expertise appears to be moderate.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate has held roles such as Graduate Teaching Fellow and adjunct faculty, but there is no explicit mention of published papers, working papers, or conference presentations on anthropological or sociological topics. Thus, the academic output quality is likely average or below average.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate has applied sociological theory in areas such as migration, labor, and Latin America studies, as well as working in community-based organizations and college program coordination, which demonstrate practical application of social science concepts.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate has a PhD in Sociology from UCLA, a distinguished program in a relevant field.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The PhD was conferred in 2014, which is not within the last 3 years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796a1428d90554e60763887",
+          "name": "Gabriel Nelson",
+          "linkedinId": "gabriel-nelson-14336326"
+        }
+      },
+      {
+        "candidate_name": "Jafari Sinclaire Allen",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jafari-sinclaire-allen-01612241",
+        "soft_scores": [
+          {
+            "criteria_name": "ethnographic_methods_expertise",
+            "reasoning": "The candidate has a PhD in Social-Cultural Anthropology and is a senior social scientist with an international reputation and publications in relevant fields. However, explicit mention of substantial fieldwork or ethnographic methods is not detailed, though implied by the anthropology background and research focus.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "academic_output_quality",
+            "reasoning": "The candidate holds editorial and directorial positions at respected institutions and has an international reputation with publications in feminist studies, Black diaspora studies, and related fields, indicating strong academic output quality.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "applied_anthropology_experience",
+            "reasoning": "The candidate has experience in applying anthropological theory to interdisciplinary contexts such as race/gender/sexuality theories, Black diaspora studies, and social/cultural anthropology. While labor migration is not explicitly mentioned, cultural identity and social studies intersect with applied anthropology in relevant contexts.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "phd_in_relevant_field",
+            "reasoning": "The candidate has a completed PhD in Social-Cultural Anthropology from Columbia University, a distinguished program.",
+            "passes": true
+          },
+          {
+            "criteria_name": "recent_phd_program",
+            "reasoning": "The information does not specify the PhD start date or completion year; given the senior academic roles held, it is unlikely the PhD was started within the last 3 years.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795fdc873bf14921fb41efb",
+          "name": "Jafari Sinclaire Allen",
+          "linkedinId": "jafari-sinclaire-allen-01612241"
+        }
+      }
+    ]
+  }
+}

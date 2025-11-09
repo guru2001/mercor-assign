@@ -1,0 +1,442 @@
+{
+  "config_path": "junior_corporate_lawyer.yml",
+  "timestamp": "2025-11-09T09:41:00.999974",
+  "object_ids": [
+    "6796c34b8a14699f161232e2",
+    "67966ce77e0084c5fa7e13bb",
+    "679623b673bf14921fb55e4a",
+    "6796ef527e0084c5fa837bff",
+    "679647983eff0c142a8659de",
+    "6796fe16f9f986ea7fc83d57",
+    "679680bd8d90554e607506fa",
+    "679644d173bf14921fb652de",
+    "6795723a8d90554e606b411e",
+    "6796dd543e76d5b5873511f6"
+  ],
+  "evaluation_result": {
+    "config_name": "junior_corporate_lawyer",
+    "num_candidates": 10,
+    "average_final_score": 50.16666666666667,
+    "average_soft_scores": [
+      {
+        "criteria_name": "international_law_familiarity",
+        "reasoning": null,
+        "average_score": 8.55
+      },
+      {
+        "criteria_name": "contract_negotiation_skills",
+        "reasoning": null,
+        "average_score": 7.95
+      },
+      {
+        "criteria_name": "ma_transaction_experience",
+        "reasoning": null,
+        "average_score": 7.85
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "reputed_law_school",
+        "reasoning": null,
+        "pass_rate": 0.8
+      },
+      {
+        "criteria_name": "appropriate_experience_level",
+        "reasoning": null,
+        "pass_rate": 0.7
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Funmi Scott (nee Oyeneyin)",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/funmi-scott-nee-oyeneyin-1ab72814",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Extensive experience in Corporate M&A transactions including advisory roles on buy side, in-house senior counsel positions related to high-value deals, and tax efficient methods of financing cross-border M&A transactions.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Has served as counsel and head of corporate law involving drafting, negotiating contracts, and providing legal advice in complex international business settings, indicating strong contract negotiation skills.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Experience includes providing international legal advice, multi-jurisdictional roles, and work at international law firms and the United Nations, showing solid familiarity with international business law and cross-border regulatory compliance.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has extensive experience beyond 4 years in multi-jurisdictional corporate law roles including in-house counsel at PE backed businesses and international law firms in London and New York.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Trained at BPP Law School, a well-regarded law school in the UK (Europe), meeting the criteria of a reputed law school in Europe.",
+            "passes": true
+          }
+        ],
+        "final_score": 86.66666666666667,
+        "raw_data": {
+          "_id": "6796c34b8a14699f161232e2",
+          "name": "Funmi Scott (nee Oyeneyin)",
+          "linkedinId": "funmi-scott-nee-oyeneyin-1ab72814"
+        }
+      },
+      {
+        "candidate_name": "María Soledad Díaz Pérez",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/mar%C3%ADasoledadd%C3%ADazp%C3%A9rez",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has experience assisting in due diligence and reviewing corporate transactions as a junior lawyer, and experience drafting, reviewing, and negotiating commercial contracts. However, there is no specific mention of supporting high-level or complex corporate M&A transactions at a top-tier law firm.",
+            "score": 6.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Candidate has specific experience drafting, reviewing, and negotiating a variety of commercial contracts (NDAs, Supply Agreements, MSAs, etc.) and preparing contract templates and playbooks. This shows competent contract negotiation skills.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate is currently studying International Business Law at IE Law School and has coursework and background in international business, trade, and tax law. Experience includes assisting with regulatory agency inquiries and cross-jurisdictional compliance matters. Familiarity with international regulatory compliance is indicated, though mostly academic rather than extensive professional advisory experience.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has junior lawyer experience and some corporate legal experience, approximately two years or less. However, the experience is from firms in the Dominican Republic, not from a leading law firm in the USA, Europe, or Canada or a major global organization. Thus, does not meet geographic and firm-tier requirements.",
+            "passes": false
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate is currently a student at IE Law School (Spain), which is considered a leading European law school, and graduated cum laude from Pontificia Universidad Católica Madre y Maestra, which is not in the USA, Europe, or Canada. IE Law School meets the reputed European law school criterion.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67966ce77e0084c5fa7e13bb",
+          "name": "María Soledad Díaz Pérez",
+          "linkedinId": "mar%C3%ADasoledadd%C3%ADazp%C3%A9rez"
+        }
+      },
+      {
+        "candidate_name": "Nicole M.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/nicole-m-86a2aa188",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has experience with Mergers & Acquisitions (M&A) skills listed during tenure at CMS Deutschland as Associate and Senior Associate, indicating involvement in M&A transactions.",
+            "score": 7.5
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Candidate has demonstrated drafting skills and experience in corporate law roles that typically involve contract negotiation, supported by skills in Compliance and Gesellschaftsrecht (corporate law), but no explicit mention of extensive contract negotiation.",
+            "score": 6.5
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate has broad international legal experience, multilingual capabilities, experience at EU institutions, and skills in EU Competition Law, Compliance, and international project coordination, indicating strong familiarity with cross-border regulatory environments.",
+            "score": 8.5
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has at least two years as a Corporate Lawyer at CMS Deutschland, a leading international law firm. This meets the requirement of 2-4 years at a top-tier law firm in Europe.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate holds an LL.M. from Luxembourg and significant professional experience in European legal institutions, but the specific law school is not named; however, Luxembourg LL.M. and work at the Court of the EU indicates a reputed European legal background.",
+            "passes": true
+          }
+        ],
+        "final_score": 75.0,
+        "raw_data": {
+          "_id": "6796ef527e0084c5fa837bff",
+          "name": "Nicole M.",
+          "linkedinId": "nicole-m-86a2aa188"
+        }
+      },
+      {
+        "candidate_name": "Nicolas Norlin",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/nicolas-norlin-b198471a",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has substantial experience in M&A transactions, including acting as project leader in large/high profile M&A transactions and handling mid-sized and small transactions. This indicates strong experience supporting M&A deals.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate has significant negotiation experience, including negotiating commercial agreements, T&Cs, and various contracts across multiple roles and industries, demonstrating strong contract negotiation skills.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Extensive experience advising multinational companies and working with international regulatory compliance, cross-border operations, and international arbitration, showing excellent familiarity with international law.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has over 15 years of experience, including roles as General Counsel, Head of Legal, and experience at top-tier law firms and multinational companies, surpassing the minimum experience requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate's educational background is not specified in the information provided, so it cannot be confirmed that he graduated from a reputed law school in the USA, Europe, or Canada.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679647983eff0c142a8659de",
+          "name": "Nicolas Norlin",
+          "linkedinId": "nicolas-norlin-b198471a"
+        }
+      },
+      {
+        "candidate_name": "Svetlana L.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/svetlana-l-1aba42102",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has experience drafting legal documents and contracts in the area of corporate law and mergers, performing due diligence procedures, and coordinating multi-jurisdictional planning which is relevant to M&A support.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate has drafted legal opinions, articles of association, contracts, and participated in negotiations, showing clear experience in negotiating and drafting legal contracts.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "The candidate has substantial experience in international jurisdictions (Seychelles, BVI, Belize), company formation, administration, compliance with international laws and treaties, and regulatory liaison demonstrating strong familiarity with international business law.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "The candidate has demonstrated experience as a corporate lawyer in international law firms and service providers with at least two years relevant experience, but the law firms are not clearly top-tier firms in the USA, Europe, or Canada. The degree from Lund University (Europe) with related legal experience supports some relevance, but no explicit mention of leading law firms or major global organizations in those regions. Location and firm reputation are unclear.",
+            "passes": false
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate graduated from Lund University in Sweden for their Master's degree, which is a reputed law school in Europe, meeting the requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796fe16f9f986ea7fc83d57",
+          "name": "Svetlana L.",
+          "linkedinId": "svetlana-l-1aba42102"
+        }
+      },
+      {
+        "candidate_name": "François De Voghel",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/fran%C3%A7ois-de-voghel-788350b",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has handled a number of corporate transactions including acquisitions and divestitures, demonstrating direct experience with M&A support.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate has negotiated numerous complex and high-value commercial and sourcing agreements, indicating strong contract negotiation skills.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Extensive international and multi-cultural experience with legal support for multinational groups and projects across Europe and Asia-Pacific shows strong familiarity with international business law and regulatory compliance.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "The candidate has significant corporate legal experience at major international firms and multinational organizations, exceeding the 2-4 year requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate graduated from reputable European institutions including Eberhard-Karls-Universität Tübingen and Katholieke Universiteit Leuven.",
+            "passes": true
+          }
+        ],
+        "final_score": 86.66666666666667,
+        "raw_data": {
+          "_id": "679644d173bf14921fb652de",
+          "name": "François De Voghel",
+          "linkedinId": "fran%C3%A7ois-de-voghel-788350b"
+        }
+      },
+      {
+        "candidate_name": "Dr. Sascha Krahe",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/dr-sascha-krahe-33250255",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "The candidate has over 20 years of diverse international legal experience including corporate legal affairs. The summary mentions working with joint ventures and mergers, indicating experience with M&A support, though no explicit focus on M&A transactions in top-tier law firms is stated.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "The candidate’s roles such as General Counsel and involvement with commercial legal affairs imply extensive experience drafting and negotiating contracts in multinational environments.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "The candidate demonstrates strong international regulatory compliance experience across multiple jurisdictions including Europe, China, Middle East, and Africa. This shows excellent familiarity with international business law and regulatory matters.",
+            "score": 10.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "The candidate has over 20 years of global legal experience, far exceeding the required 2-4 years. While specific experience at a 'top-tier international law firm' as a corporate lawyer is not explicitly mentioned, the candidate’s background includes law firm and in-house senior roles in well-known companies suggesting this criterion is met.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "The candidate graduated from the University of Kiel and University of Cologne, both well-regarded European law schools. Additionally, he holds a Doctor of Law degree from University of California, Berkeley, a top US law school. Hence, he meets the law school reputation requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 86.66666666666667,
+        "raw_data": {
+          "_id": "6795723a8d90554e606b411e",
+          "name": "Dr. Sascha Krahe",
+          "linkedinId": "dr-sascha-krahe-33250255"
+        }
+      },
+      {
+        "candidate_name": "Yvo Van Bijsterveld",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/yvo-van-bijsterveld-5695685",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Extensive experience in M&A including domestic and cross-border transactions working with multiple top-tier law firms and clients, indicating strong hands-on M&A transaction support.",
+            "score": 9.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Significant experience in corporate law and M&A across various firms, involving contract drafting and negotiation especially in private equity and real estate sectors.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Specializes in cross-border M&A and corporate governance, with knowledge of international regulatory compliance as per educational background and professional experience.",
+            "score": 8.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Over a decade of experience as a lawyer including senior legal consultant roles at multiple leading international law firms in Europe, fully meeting the experience requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Degree from Erasmus University Rotterdam, with postgraduate diplomas from Radboud University Nijmegen and VU University Amsterdam, all reputable European institutions.",
+            "passes": true
+          }
+        ],
+        "final_score": 83.33333333333334,
+        "raw_data": {
+          "_id": "679623b673bf14921fb55e4a",
+          "name": "Yvo Van Bijsterveld",
+          "linkedinId": "yvo-van-bijsterveld-5695685"
+        }
+      },
+      {
+        "candidate_name": "Hélio Gilberto Belfort Amaral",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/heliobelfort",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has very experienced in M&A, including managing M&A cases both national and international at Marins Bertoldi Advogados, which indicates strong support experience in Corporate M&A transactions.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Candidate has experience negotiating with partners and market participants in a regulated market (insurance), and managed contract portfolios and negotiations at Poletto & Possamai, showing good contract negotiation skills.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate has a double major in Law and International Relations, international experience living in France, and managed international and cross-border cases involving international workforce mobility, logistics, and succession planning, demonstrating good familiarity with international legal and regulatory frameworks.",
+            "score": 7.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has multiple years of experience as a corporate lawyer in Brazil, but not explicitly at a leading law firm in USA, Europe, or Canada, nor in-house at a major global organization. The firms mentioned are regional/national, not clearly leading international firms as per the criteria.",
+            "passes": false
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate graduated from Unicuritiba, a Brazilian law school, which is not among reputed law schools in the USA, Europe, or Canada as per the criteria.",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679680bd8d90554e607506fa",
+          "name": "Hélio Gilberto Belfort Amaral",
+          "linkedinId": "heliobelfort"
+        }
+      },
+      {
+        "candidate_name": "Jaqueline Chang",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/jaqueline-chang-5b881a27",
+        "soft_scores": [
+          {
+            "criteria_name": "ma_transaction_experience",
+            "reasoning": "Candidate has direct experience supporting M&A transactions as evidenced by roles involving M&A at Campos Mello Advogados (in cooperation with DLA Piper), Petrobras Netherlands BV, and previous internships and associate positions focused on Corporate and M&A. This indicates solid hands-on experience including due diligence and legal documentation.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "contract_negotiation_skills",
+            "reasoning": "Candidate's roles explicitly include contract law and contracts experience across multiple positions (Senior Legal Counsel, Associate, and Intern level), indicating frequent drafting and negotiation of commercial agreements.",
+            "score": 8.0
+          },
+          {
+            "criteria_name": "international_law_familiarity",
+            "reasoning": "Candidate holds a Master's degree in International Financial Law from King's College London and has worked in cross-border transactions and compliance roles. The international focus of education and work experience in multiple jurisdictions supports a strong familiarity with international business law.",
+            "score": 9.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "appropriate_experience_level",
+            "reasoning": "Candidate has experience as an Associate and Senior Legal Counsel at internationally recognized law firms and a global organization (Petrobras Netherlands BV). Cumulatively, the experience exceeds two years and is in relevant jurisdictions (Europe and internationally respected firms), meeting the requirement.",
+            "passes": true
+          },
+          {
+            "criteria_name": "reputed_law_school",
+            "reasoning": "Candidate graduated with a Master's degree from King's College London, a reputed European law school, meeting the criterion.",
+            "passes": true
+          }
+        ],
+        "final_score": 83.33333333333334,
+        "raw_data": {
+          "_id": "6796dd543e76d5b5873511f6",
+          "name": "Jaqueline Chang",
+          "linkedinId": "jaqueline-chang-5b881a27"
+        }
+      }
+    ]
+  }
+}

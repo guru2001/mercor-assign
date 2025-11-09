@@ -1,0 +1,442 @@
+{
+  "config_path": "doctors_md.yml",
+  "timestamp": "2025-11-09T09:38:01.640435",
+  "object_ids": [
+    "679515a152a365d1167cd760",
+    "679516418d90554e6067de7b",
+    "67952ff652a365d1167dde11",
+    "67966b678d90554e6074388b",
+    "6795eba90db3e792567d1b01",
+    "67960c733e76d5b5872dd14f",
+    "6796cb393eff0c142a8b1864",
+    "679491117e0084c5fa6c9aca",
+    "6796a74aa1a09a48feba9bbd",
+    "679669df8d90554e6074285b"
+  ],
+  "evaluation_result": {
+    "config_name": "doctors_md",
+    "num_candidates": 10,
+    "average_final_score": 0.0,
+    "average_soft_scores": [
+      {
+        "criteria_name": "ehr_systems_familiarity",
+        "reasoning": null,
+        "average_score": 4.7
+      },
+      {
+        "criteria_name": "telemedicine_comfort",
+        "reasoning": null,
+        "average_score": 3.2
+      }
+    ],
+    "average_hard_scores": [
+      {
+        "criteria_name": "two_plus_years_clinical",
+        "reasoning": null,
+        "pass_rate": 0.1
+      },
+      {
+        "criteria_name": "general_practitioner_experience",
+        "reasoning": null,
+        "pass_rate": 0.9
+      },
+      {
+        "criteria_name": "top_us_md_degree",
+        "reasoning": null,
+        "pass_rate": 0.0
+      }
+    ],
+    "individual_results": [
+      {
+        "candidate_name": "Hamlet Mulu",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/hamlet-mulu-652225137",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "No explicit mention of experience with EHR systems or managing high patient volumes in the outpatient setting, though clinical experience as a General Practitioner may imply some familiarity.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "No mention of telemedicine skills or telehealth experience; rating low due to lack of direct evidence.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "Degree obtained in Columbia, Maryland, United States, but no indication that it's from a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "Clinical experience is mentioned but it is not specified as 2+ years in the U.S.; experience appears international.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "Candidate has clear experience working as a General Practitioner at two institutions.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679515a152a365d1167cd760",
+          "name": "Hamlet Mulu",
+          "linkedinId": "hamlet-mulu-652225137"
+        }
+      },
+      {
+        "candidate_name": "Muhammad Saad",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/muhammad-saad-4a72b889",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "The candidate has worked in multiple hospitals and healthcare systems in the UK, Ireland, and the US. This implies experience with electronic health record (EHR) systems and managing patient volumes in hospital and outpatient settings, though no explicit mention of family medicine setting is found.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "No explicit mention of telemedicine experience or patient triage via remote consults. However, the candidate demonstrates interdisciplinary coordination through research collaborations and clinical work, which suggests some comfort with coordination. Still, telemedicine expertise is not clearly stated.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "The candidate holds an MD from King Edward Medical University, which is located in Pakistan, not a top U.S. medical school. They have US ECFMG certification but not a top US MD degree.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "The candidate has US clinical experience as a postdoctoral research fellow at the University of Maryland Medical Center, but this research role is unlikely to count as direct clinical practice experience. There is no clear evidence of over two years of clinical practice experience in the US as a practitioner.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "The candidate has experience acting as a physician in charge of two health facilities including inpatient, outpatient, and emergency duties. This experience is analogous to general practice although titled differently. Therefore, the candidate has general practitioner experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679516418d90554e6067de7b",
+          "name": "Muhammad Saad",
+          "linkedinId": "muhammad-saad-4a72b889"
+        }
+      },
+      {
+        "candidate_name": "Dr. Patrick Herdzik",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/drpatrickherdzik519",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "While the candidate has extensive experience in general practice and hospital settings, there is no explicit mention of familiarity with EHR systems or managing high patient volumes in outpatient or family medicine settings.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "The candidate has experience as a Family Medicine Physician and general practitioner, but there is no specific mention of telemedicine consultation experience or patient triage via telemedicine.",
+            "score": 3.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "The MD degree was obtained from Poznan University of Medical Sciences (Poland), not a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "The candidate has general practice and foundation training experience in the UK and works in clinical roles. However, there is no information indicating clinical practice experience in the U.S.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "The candidate has multiple roles explicitly as a General Practitioner and Family Medicine Physician.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67952ff652a365d1167dde11",
+          "name": "Dr. Patrick Herdzik",
+          "linkedinId": "drpatrickherdzik519"
+        }
+      },
+      {
+        "candidate_name": "María Angélica Munar González",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/mar%C3%ADa-ang%C3%A9lica-munar-gonz%C3%A1lez-8803a1a5",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "The summary indicates experience in primary care and public health roles that likely involved patient management, but there is no explicit mention of EHR system familiarity or managing high patient volumes in outpatient or family medicine settings in the U.S.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "While telemedicine is not explicitly mentioned, the candidate has experience in communication and public health coordination roles, suggesting some capability in interdisciplinary coordination and patient communication, which aligns moderately with telemedicine comfort.",
+            "score": 6.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "The candidate has an MD from Universidad De La Sabana, which is an international medical school, not a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "The candidate has over 3 years of medical experience but it is unclear if this experience is strictly clinical practice in the U.S.; the summary suggests seeking to practice in the U.S. and mentions locations but does not clearly confirm 2+ years of U.S. clinical practice.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "The candidate has primary care experience working as a Medical Doctor with skills in primary care, which corresponds with general practitioner experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67966b678d90554e6074388b",
+          "name": "María Angélica Munar González",
+          "linkedinId": "mar%C3%ADa-ang%C3%A9lica-munar-gonz%C3%A1lez-8803a1a5"
+        }
+      },
+      {
+        "candidate_name": "Dimas Candra Kusworo",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/dimas-candra-kusworo-668b37112",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "No explicit information is provided about experience with EHR systems or managing high patient volumes in outpatient/family medicine settings.",
+            "score": 3.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "The summary does not mention telemedicine experience or comfort with telemedicine consultations, patient triage, or coordination; no direct evidence of telemedicine skills is given.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "Candidate earned an MD from Universitas Andalas, which is not a U.S. medical school, let alone a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "Candidate has 2+ years of clinical experience but it is not specified that this experience was in the U.S.; location of clinical practice appears to be Indonesia based on hospitals named.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "Candidate has experience working as a General Practitioner at multiple hospitals, clearly indicating relevant GP experience.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6795eba90db3e792567d1b01",
+          "name": "Dimas Candra Kusworo",
+          "linkedinId": "dimas-candra-kusworo-668b37112"
+        }
+      },
+      {
+        "candidate_name": "Elham Sadeghi Majd",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/elham-sadeghi-majd-a081971b6",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "The candidate has experience working as a General Practitioner and in several medical practice environments, indicating some familiarity with outpatient clinical workflows, but no explicit mention of specific EHR systems or managing high patient volumes.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "No explicit mention of telemedicine experience or comfort with telemedicine consultations and patient triage. However, the candidate has experience in patient care and general practice, which implies a moderate level of comfort.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "The candidate has an MD degree from Tabriz University of Medical Sciences, which is not a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "The candidate has worked as a General Practitioner and has various observer/extern roles, but it's unclear if these sum to over two years of clinical practice in the U.S. The employment at 'Diba Clinic' as a General Practitioner is stated, but the location is not specified. Given lack of clear evidence of 2+ years clinical practice specifically in the U.S., this criterion is failed.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "The candidate has explicit experience working as a General Practitioner at the Diba Clinic.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "67960c733e76d5b5872dd14f",
+          "name": "Elham Sadeghi Majd",
+          "linkedinId": "elham-sadeghi-majd-a081971b6"
+        }
+      },
+      {
+        "candidate_name": "Filza Aldina Humaira",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/filza-aldina-humaira-580a10237",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "The candidate has experience working as a general practitioner in hospital and community settings, which typically involve EHR systems, but there is no explicit mention of EHR systems use or managing high patient volumes in outpatient or family medicine.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "There is no explicit mention of telemedicine experience or comfort conducting telemedicine consultations, patient triage, or interdisciplinary coordination related to telehealth.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "The candidate has an MD from Universitas Sumatera Utara (Indonesia), not a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "The candidate has over two years of clinical experience as a general practitioner in Indonesia, but no mention of clinical practice experience in the U.S.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "The candidate has several years of experience working as a General Practitioner in various hospitals and community health centers.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796cb393eff0c142a8b1864",
+          "name": "Filza Aldina Humaira",
+          "linkedinId": "filza-aldina-humaira-580a10237"
+        }
+      },
+      {
+        "candidate_name": "Tsnate Eskinder Taye",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/tsnate-eskinder-taye-06700413a",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "The candidate has experience as a Medical Assistant and observership in a primary care clinic, suggesting some exposure to EHR systems and outpatient settings, but there is no explicit mention of EHR system proficiency or managing high patient volumes.",
+            "score": 5.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "There is no direct mention of telemedicine experience or comfort. However, the candidate emphasizes patient-centric care, patient education, and experience in diverse settings, which might support some comfort, but this is not explicitly stated.",
+            "score": 3.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "The candidate has an MD degree from Myungsung Medical College (an international medical school), not a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "The candidate has medical internship experience and observerships, but no indication of over two years of U.S. clinical practice.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "The candidate has experience in internal medicine primary care settings and in various clinical roles, but no explicit mention of working as a General Practitioner (GP).",
+            "passes": false
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679491117e0084c5fa6c9aca",
+          "name": "Tsnate Eskinder Taye",
+          "linkedinId": "tsnate-eskinder-taye-06700413a"
+        }
+      },
+      {
+        "candidate_name": "Michael E",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/michael-e-8456ab147",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "Candidate has experience working in hospital and healthcare settings and is skilled in healthcare management and Microsoft Office, but there is no explicit mention of EHR system familiarity or managing high patient volumes in outpatient or family medicine settings.",
+            "score": 4.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "No explicit mention of telemedicine experience or comfort with telemedicine consultations, patient triage, or interdisciplinary coordination in the candidate's summary or experience.",
+            "score": 2.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "Candidate has an MD degree from St. Paul's Hospital Millennium Medical College, which is not a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "Candidate has experience as a General Practitioner at Lalibela Hospital but no indication this experience is in the U.S. or that it spans 2+ years in the U.S.",
+            "passes": false
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "Candidate has demonstrable experience as a General Practitioner at Lalibela Hospital.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "6796a74aa1a09a48feba9bbd",
+          "name": "Michael E",
+          "linkedinId": "michael-e-8456ab147"
+        }
+      },
+      {
+        "candidate_name": "Marhamah H.",
+        "candidate_linkedin_url": "https://www.linkedin.com/in/marhamahhasnul",
+        "soft_scores": [
+          {
+            "criteria_name": "ehr_systems_familiarity",
+            "reasoning": "Candidate has experience working as a General Practitioner and in healthcare management, which likely involves familiarity with EHR systems and managing patient volumes. However, there is no explicit mention of EHR systems or outpatient/family medicine settings, so score is good but not excellent.",
+            "score": 7.0
+          },
+          {
+            "criteria_name": "telemedicine_comfort",
+            "reasoning": "No explicit mention of telemedicine experience or comfort with telemedicine consultations, patient triage, or interdisciplinary coordination is provided. Given clinical roles in general practice, some familiarity might be inferred but not clearly stated.",
+            "score": 4.0
+          }
+        ],
+        "hard_scores": [
+          {
+            "criteria_name": "top_us_md_degree",
+            "reasoning": "Candidate holds an MD from Universitas Andalas, which is not a U.S. medical school, let alone a top U.S. medical school.",
+            "passes": false
+          },
+          {
+            "criteria_name": "two_plus_years_clinical",
+            "reasoning": "Candidate has worked as a General Practitioner in Savannah, Georgia, United States with multiple roles; this implies clinical experience of over two years in the U.S., hence this criterion is met.",
+            "passes": true
+          },
+          {
+            "criteria_name": "general_practitioner_experience",
+            "reasoning": "Candidate has multiple roles titled General Practitioner, clearly meeting the experience requirement.",
+            "passes": true
+          }
+        ],
+        "final_score": 0.0,
+        "raw_data": {
+          "_id": "679669df8d90554e6074285b",
+          "name": "Marhamah H.",
+          "linkedinId": "marhamahhasnul"
+        }
+      }
+    ]
+  }
+}
